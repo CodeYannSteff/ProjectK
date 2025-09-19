@@ -1,0 +1,38 @@
+08:57:18 - Loaded 4 karts, ignoring incompatible fields.
+08:57:19 - Application starting up...
+08:57:19 - Scanner starting...
+08:57:19 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+08:57:19 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+08:57:19 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+08:57:19 - STATE: 'Kart-99B4' changing from STATIONARY -> AWAITING_RIDE
+08:57:21 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+08:57:31 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+08:57:33 - New UI client connected.
+08:57:35 - STATE: 'Kart-99B4' changing from AWAITING_RIDE -> STATIONARY
+08:58:08 - UI client disconnected.
+08:58:08 - New UI client connected.
+08:58:09 - UI client disconnected.
+08:58:09 - New UI client connected.
+08:58:09 - UI client disconnected.
+08:58:09 - New UI client connected.
+08:58:09 - UI client disconnected.
+08:58:09 - New UI client connected.
+08:58:09 - UI client disconnected.
+08:58:09 - New UI client connected.
+08:58:09 - UI client disconnected.
+08:58:09 - New UI client connected.
+08:58:10 - UI client disconnected.
+08:58:10 - New UI client connected.
+08:58:10 - UI client disconnected.
+08:58:10 - New UI client connected.
+08:58:10 - UI client disconnected.
+08:58:10 - New UI client connected.
+08:58:10 - UI client disconnected.
+08:58:10 - New UI client connected.
+08:58:10 - UI client disconnected.
+08:58:10 - New UI client connected.
+08:58:19 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+09:01:20 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+09:02:06 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+09:06:11 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+09:11:03 - Pornire test semnal pentru DC:2C:6E:9D:30:9F...

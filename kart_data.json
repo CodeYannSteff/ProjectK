@@ -1,0 +1,50 @@
+{
+    "DC:2C:6E:9F:99:9F": {
+        "mac_address": "DC:2C:6E:9F:99:9F",
+        "name": "Kart-999F",
+        "status": "STATIONARY",
+        "last_seen": 1755756658.8336349,
+        "last_known_rssi": -49,
+        "is_virtual": false,
+        "notes": "",
+        "time_entered_await": 1755756608.6453464,
+        "category": "Default",
+        "is_online": false
+    },
+    "DC:2C:6E:9F:99:9A": {
+        "mac_address": "DC:2C:6E:9F:99:9A",
+        "name": "Kart-999A",
+        "status": "STATIONARY",
+        "last_seen": 1755756642.7964156,
+        "last_known_rssi": -46,
+        "is_virtual": false,
+        "notes": "",
+        "time_entered_await": 1755756608.6477041,
+        "category": "Default",
+        "is_online": false
+    },
+    "DC:2C:6E:9D:30:9F": {
+        "mac_address": "DC:2C:6E:9D:30:9F",
+        "name": "Kart-309F",
+        "status": "STATIONARY",
+        "last_seen": 1755756640.7948432,
+        "last_known_rssi": -39,
+        "is_virtual": false,
+        "notes": "",
+        "time_entered_await": 1755756608.6507301,
+        "category": "Default",
+        "is_online": false
+    },
+    "DC:2C:6E:9F:99:B4": {
+        "mac_address": "DC:2C:6E:9F:99:B4",
+        "name": "Kart-99B4",
+        "status": "STATIONARY",
+        "last_seen": 1755756614.6843538,
+        "last_known_rssi": -44,
+        "is_virtual": false,
+        "notes": "",
+        "time_entered_await": 1755756608.6521444,
+        "category": "Standard",
+        "is_online": false
+    }
+}

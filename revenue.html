@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panou Venituri</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #111827; color: #f3f4f6; }
+        .chart-container { background-color: #1f2937; border-radius: 0.5rem; padding: 1.5rem; border: 1px solid #374151;}
+        .modal-backdrop { background-color: rgba(0, 0, 0, 0.75); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #1f2937; }
+        ::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #6b7280; }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <div class="container mx-auto p-4 md:p-6 lg:p-8">
+        <header class="flex flex-wrap justify-between items-center mb-6 pb-4 border-b border-gray-700">
+            <div>
+                <a href="/" class="text-sm text-cyan-400 hover:text-cyan-300"><i class="fas fa-arrow-left mr-2"></i>Înapoi la Panoul Principal</a>
+                <h1 class="text-3xl md:text-4xl font-bold text-white mt-1"><i class="fas fa-chart-line mr-3 text-emerald-400"></i>Panou Venituri</h1>
+            </div>
+            <div class="flex items-center space-x-2 mt-4 md:mt-0">
+                 <button id="open-pricing-btn" class="bg-blue-600 hover:bg-blue-500 text-white font-bold py-2 px-4 rounded-lg transition duration-300">
+                    <i class="fas fa-tags"></i><span class="hidden md:inline ml-2">Configurează Prețuri</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Statistici -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div class="bg-gray-800 p-6 rounded-lg border border-gray-700"><p class="text-sm text-gray-400">Venit Total</p><p id="total-revenue" class="text-3xl font-bold text-green-400">0.00 RON</p></div>
+            <div class="bg-gray-800 p-6 rounded-lg border border-gray-700"><p class="text-sm text-gray-400">Curse Totale</p><p id="total-rides" class="text-3xl font-bold">0</p></div>
+            <div class="bg-gray-800 p-6 rounded-lg border border-gray-700"><p class="text-sm text-gray-400">Minute Facturate Total</p><p id="total-minutes" class="text-3xl font-bold">0</p></div>
+            <div class="bg-gray-800 p-6 rounded-lg border border-gray-700"><p class="text-sm text-gray-400">Valoare Medie Cursă</p><p id="avg-revenue" class="text-3xl font-bold">0.00 RON</p></div>
+        </div>
+
+        <!-- Grafice -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+            <div class="chart-container"><canvas id="revenueByDayChart"></canvas></div>
+            <div class="chart-container"><canvas id="revenueByKartChart"></canvas></div>
+        </div>
+
+        <!-- Lista Curse -->
+        <div>
+            <h2 class="text-2xl font-bold mb-4 text-white"><i class="fas fa-list-ol mr-2 text-gray-400"></i>Curse Finalizate</h2>
+            <div class="bg-gray-800 rounded-lg border border-gray-700 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-700">
+                        <thead class="bg-gray-900"><tr><th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Kart</th><th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Ora de Start</th><th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Durată</th><th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Venit</th></tr></thead>
+                        <tbody id="ride-list-body" class="bg-gray-800 divide-y divide-gray-700"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal Prețuri -->
+    <div id="pricing-modal" class="fixed inset-0 z-50 hidden items-center justify-center modal-backdrop">
+        <div class="bg-gray-800 rounded-lg shadow-xl w-11/12 md:w-1/2 lg:w-1/3 p-6 border border-gray-600">
+            <div class="flex justify-between items-center mb-6"><h2 class="text-2xl font-bold text-white">Configurează Categorii de Preț</h2><button id="close-pricing-btn" class="text-gray-400 hover:text-white text-3xl leading-none">&times;</button></div>
+            <div id="price-category-list" class="space-y-3"></div>
+            <div class="mt-6 flex justify-between">
+                <button id="add-category-btn" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2 px-4 rounded-lg transition duration-300">Adaugă Categorie</button>
+                <button id="save-prices-btn" class="bg-green-600 hover:bg-green-500 text-white font-bold py-2 px-4 rounded-lg transition duration-300">Salvează Prețurile</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const WS_URL = `ws://${window.location.host}/ws`;
+        let ws;
+        let revenueByDayChart, revenueByKartChart;
+        let allRides = [], allKarts = {};
+
+        const totalRevenueEl = document.getElementById('total-revenue');
+        const totalRidesEl = document.getElementById('total-rides');
+        const totalMinutesEl = document.getElementById('total-minutes');
+        const avgRevenueEl = document.getElementById('avg-revenue');
+        const rideListBody = document.getElementById('ride-list-body');
+        const pricingModal = document.getElementById('pricing-modal');
+        const priceCategoryList = document.getElementById('price-category-list');
+        
+        let currentConfig = {};
+
+        function connect() {
+            ws = new WebSocket(WS_URL);
+            ws.onopen = () => { console.log('Revenue WS conectat'); ws.send(JSON.stringify({ action: 'get_revenue_data' })); };
+            ws.onmessage = (event) => {
+                const message = JSON.parse(event.data);
+                if (message.type === 'revenue_data') {
+                    allRides = message.data.rides;
+                    allKarts = message.data.karts.reduce((acc, k) => { acc[k.mac_address] = k; return acc; }, {});
+                    updateDashboard();
+                } else if (message.type === 'config_update') {
+                    currentConfig = message.data;
+                    populatePriceEditor();
+                    updateDashboard(); // Recalculate with new config
+                }
+            };
+            ws.onclose = () => { console.log('Revenue WS deconectat. Reconectare...'); setTimeout(connect, 3000); };
+            ws.onerror = (error) => { console.error('Eroare WebSocket:', error); ws.close(); };
+        }
+        
+        function sendWsMessage(data) {
+            if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(data));
+        }
+
+        function updateDashboard() {
+            const minDuration = currentConfig.MINIMUM_RIDE_DURATION_FOR_REVENUE || 0;
+            const validRides = allRides.filter(r => r.duration_minutes >= minDuration);
+
+            const totalRevenue = validRides.reduce((sum, r) => sum + (r.revenue || 0), 0);
+            const totalMinutes = validRides.reduce((sum, r) => sum + (r.duration_minutes || 0), 0);
+            
+            totalRevenueEl.textContent = `${totalRevenue.toFixed(2)} RON`;
+            totalRidesEl.textContent = validRides.length;
+            totalMinutesEl.textContent = totalMinutes;
+            avgRevenueEl.textContent = validRides.length > 0 ? `${(totalRevenue / validRides.length).toFixed(2)} RON` : '0.00 RON';
+
+            populateRideList(validRides);
+            renderRevenueByDayChart(validRides);
+            renderRevenueByKartChart(validRides);
+        }
+
+        function populateRideList(rides) {
+            rideListBody.innerHTML = '';
+            if (rides.length === 0) {
+                rideListBody.innerHTML = `<tr><td colspan="4" class="text-center py-4 text-gray-400">Nu s-au găsit curse finalizate.</td></tr>`;
+                return;
+            }
+            rides.forEach(ride => {
+                const kartName = allKarts[ride.mac_address]?.name || 'Kart Necunoscut';
+                const row = document.createElement('tr');
+                row.className = 'hover:bg-gray-700';
+                row.innerHTML = `
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-semibold text-white">${kartName}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">${new Date(ride.start_time).toLocaleString('ro-RO')}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">${ride.duration_minutes} min</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-green-400">${(ride.revenue || 0).toFixed(2)} RON</td>
+                `;
+                rideListBody.appendChild(row);
+            });
+        }
+
+        const chartOptions = {
+            responsive: true, maintainAspectRatio: false,
+            scales: { y: { beginAtZero: true, ticks: { color: '#9ca3af' }, grid: { color: '#374151' } }, x: { ticks: { color: '#9ca3af' }, grid: { color: '#374151' } } },
+            plugins: { legend: { labels: { color: '#d1d5db' } } }
+        };
+
+        function renderRevenueByDayChart(rides) {
+            const revenueByDay = rides.reduce((acc, ride) => {
+                const day = new Date(ride.start_time).toISOString().split('T')[0];
+                acc[day] = (acc[day] || 0) + (ride.revenue || 0);
+                return acc;
+            }, {});
+            const sortedDays = Object.keys(revenueByDay).sort();
+            const data = {
+                labels: sortedDays,
+                datasets: [{ label: 'Venit pe Zi (RON)', data: sortedDays.map(day => revenueByDay[day]), backgroundColor: 'rgba(52, 211, 153, 0.5)', borderColor: 'rgba(52, 211, 153, 1)', borderWidth: 1, tension: 0.1 }]
+            };
+            if (revenueByDayChart) revenueByDayChart.destroy();
+            revenueByDayChart = new Chart(document.getElementById('revenueByDayChart'), { type: 'bar', data, options: chartOptions });
+        }
+
+        function renderRevenueByKartChart(rides) {
+            const revenueByKart = rides.reduce((acc, ride) => {
+                const kartName = allKarts[ride.mac_address]?.name || 'Necunoscut';
+                acc[kartName] = (acc[kartName] || 0) + (ride.revenue || 0);
+                return acc;
+            }, {});
+            const data = {
+                labels: Object.keys(revenueByKart),
+                datasets: [{ label: 'Venit pe Kart (RON)', data: Object.values(revenueByKart), backgroundColor: ['#3b82f6', '#8b5cf6', '#ec4899', '#f97316', '#14b8a6', '#facc15'] }]
+            };
+            if (revenueByKartChart) revenueByKartChart.destroy();
+            revenueByKartChart = new Chart(document.getElementById('revenueByKartChart'), { type: 'doughnut', data, options: { ...chartOptions, scales: {} } });
+        }
+        
+        function populatePriceEditor() {
+            priceCategoryList.innerHTML = '';
+            const categories = currentConfig.PRICE_CATEGORIES || {};
+            Object.entries(categories).forEach(([name, price]) => {
+                const div = document.createElement('div');
+                div.className = 'flex items-center gap-2';
+                div.innerHTML = `
+                    <input type="text" value="${name}" class="flex-1 bg-gray-700 border-gray-600 rounded-md p-2 text-white category-name" placeholder="Nume Categorie">
+                    <input type="number" value="${price}" step="0.01" class="w-28 bg-gray-700 border-gray-600 rounded-md p-2 text-white category-price" placeholder="Preț/min">
+                    <button class="text-red-500 hover:text-red-400 remove-category-btn text-2xl">&times;</button>
+                `;
+                priceCategoryList.appendChild(div);
+            });
+        }
+        
+        document.getElementById('open-pricing-btn').addEventListener('click', () => pricingModal.classList.add('flex') & pricingModal.classList.remove('hidden'));
+        document.getElementById('close-pricing-btn').addEventListener('click', () => pricingModal.classList.remove('flex') & pricingModal.classList.add('hidden'));
+        
+        document.getElementById('add-category-btn').addEventListener('click', () => {
+            const div = document.createElement('div');
+            div.className = 'flex items-center gap-2';
+            div.innerHTML = `
+                <input type="text" class="flex-1 bg-gray-700 border-gray-600 rounded-md p-2 text-white category-name" placeholder="Categorie Nouă">
+                <input type="number" step="0.01" class="w-28 bg-gray-700 border-gray-600 rounded-md p-2 text-white category-price" placeholder="0.00">
+                <button class="text-red-500 hover:text-red-400 remove-category-btn text-2xl">&times;</button>
+            `;
+            priceCategoryList.appendChild(div);
+        });
+        
+        priceCategoryList.addEventListener('click', e => {
+            if (e.target.classList.contains('remove-category-btn')) {
+                e.target.parentElement.remove();
+            }
+        });
+        
+        document.getElementById('save-prices-btn').addEventListener('click', () => {
+            const newPrices = {};
+            priceCategoryList.querySelectorAll('div.flex').forEach(row => {
+                const nameInput = row.querySelector('.category-name');
+                const priceInput = row.querySelector('.category-price');
+                if (nameInput && priceInput) {
+                    const name = nameInput.value.trim();
+                    const price = parseFloat(priceInput.value);
+                    if (name && !isNaN(price)) {
+                        newPrices[name] = price;
+                    }
+                }
+            });
+            
+            const newConfig = { ...currentConfig, PRICE_CATEGORIES: newPrices };
+            sendWsMessage({ action: 'update_settings', settings: newConfig });
+            pricingModal.classList.remove('flex') & pricingModal.classList.add('hidden');
+        });
+
+        connect();
+    });
+    </script>
+</body>
+</html>

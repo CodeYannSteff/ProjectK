@@ -1,0 +1,162 @@
+2025-08-10 10:35:44,600 - WARNING - Kart data file not found or invalid. Starting fresh.
+2025-08-10 10:35:44,792 - INFO - Application starting up...
+2025-08-10 10:35:44,792 - INFO - Background tasks created.
+2025-08-10 10:35:46,075 - INFO - DISCOVERY: Found new kart: DC:2C:6E:9F:99:9A.
+2025-08-10 10:36:00,553 - INFO - DISCOVERY: Found new kart: DC:2C:6E:9F:99:9F.
+2025-08-10 10:36:31,587 - ERROR - WebSocket Error: name 'kart' is not defined
+2025-08-10 10:36:50,474 - INFO - DISCOVERY: Found new kart: DC:2C:6E:9D:30:9F.
+2025-08-10 10:55:56,370 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 19:54:24,049 - WARNING - Kart data file not found or invalid. Starting fresh.
+2025-08-10 19:54:24,124 - INFO - Application starting up...
+2025-08-10 19:54:24,125 - INFO - Background tasks created.
+2025-08-10 19:54:24,171 - INFO - Starting continuous BLE scanner...
+2025-08-10 19:54:24,961 - INFO - DISCOVERY: Found new kart: DC:2C:6E:9F:99:9F.
+2025-08-10 19:54:39,172 - INFO - Periodic state check and data save complete.
+2025-08-10 19:54:41,613 - INFO - DISCOVERY: Found new kart: DC:2C:6E:9F:99:9A.
+2025-08-10 19:54:54,194 - INFO - Periodic state check and data save complete.
+2025-08-10 19:55:09,224 - INFO - Periodic state check and data save complete.
+2025-08-10 19:55:20,965 - INFO - DISCOVERY: Found new kart: DC:2C:6E:9D:30:9F.
+2025-08-10 19:55:24,239 - INFO - Periodic state check and data save complete.
+2025-08-10 19:55:39,226 - INFO - Periodic state check and data save complete.
+2025-08-10 19:55:54,218 - INFO - Periodic state check and data save complete.
+2025-08-10 19:56:09,232 - INFO - Periodic state check and data save complete.
+2025-08-10 19:56:24,237 - INFO - Periodic state check and data save complete.
+2025-08-10 19:56:39,267 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) is now IN_USE.
+2025-08-10 19:56:39,270 - INFO - Periodic state check and data save complete.
+2025-08-10 19:56:54,281 - INFO - Periodic state check and data save complete.
+2025-08-10 19:56:57,934 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) returned. Duration: 0 mins.
+2025-08-10 19:57:09,314 - INFO - Periodic state check and data save complete.
+2025-08-10 19:57:24,336 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) is now IN_USE.
+2025-08-10 19:57:24,337 - INFO - Periodic state check and data save complete.
+2025-08-10 19:57:39,333 - INFO - Periodic state check and data save complete.
+2025-08-10 19:57:54,340 - INFO - Periodic state check and data save complete.
+2025-08-10 19:58:09,360 - INFO - Periodic state check and data save complete.
+2025-08-10 19:58:24,360 - INFO - Periodic state check and data save complete.
+2025-08-10 19:58:39,374 - INFO - Periodic state check and data save complete.
+2025-08-10 19:58:54,394 - INFO - Periodic state check and data save complete.
+2025-08-10 19:59:09,409 - INFO - Periodic state check and data save complete.
+2025-08-10 19:59:24,422 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) is now IN_USE.
+2025-08-10 19:59:24,423 - INFO - Periodic state check and data save complete.
+2025-08-10 19:59:31,616 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) returned. Duration: 2 mins.
+2025-08-10 19:59:39,436 - INFO - Periodic state check and data save complete.
+2025-08-10 19:59:54,437 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) is now IN_USE.
+2025-08-10 19:59:54,438 - INFO - Periodic state check and data save complete.
+2025-08-10 20:00:06,965 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) returned. Duration: 0 mins.
+2025-08-10 20:00:09,461 - INFO - Periodic state check and data save complete.
+2025-08-10 20:00:24,470 - INFO - Periodic state check and data save complete.
+2025-08-10 20:00:36,000 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) returned. Duration: 1 mins.
+2025-08-10 20:00:39,500 - INFO - Periodic state check and data save complete.
+2025-08-10 20:00:54,516 - INFO - Periodic state check and data save complete.
+2025-08-10 20:00:56,316 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:01:09,537 - INFO - Periodic state check and data save complete.
+2025-08-10 20:01:24,546 - INFO - Periodic state check and data save complete.
+2025-08-10 20:01:39,557 - INFO - Periodic state check and data save complete.
+2025-08-10 20:01:54,558 - INFO - Periodic state check and data save complete.
+2025-08-10 20:02:09,560 - INFO - Periodic state check and data save complete.
+2025-08-10 20:02:24,562 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) is now IN_USE.
+2025-08-10 20:02:24,562 - INFO - Periodic state check and data save complete.
+2025-08-10 20:02:39,568 - INFO - Periodic state check and data save complete.
+2025-08-10 20:02:42,968 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) returned. Duration: 0 mins.
+2025-08-10 20:02:54,580 - INFO - Periodic state check and data save complete.
+2025-08-10 20:03:09,576 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) is now IN_USE.
+2025-08-10 20:03:09,576 - INFO - Periodic state check and data save complete.
+2025-08-10 20:03:24,599 - INFO - Periodic state check and data save complete.
+2025-08-10 20:03:24,878 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:03:25,532 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:03:39,615 - INFO - Periodic state check and data save complete.
+2025-08-10 20:03:54,637 - INFO - Periodic state check and data save complete.
+2025-08-10 20:04:09,651 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) is now IN_USE.
+2025-08-10 20:04:09,652 - INFO - Periodic state check and data save complete.
+2025-08-10 20:04:10,972 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) returned. Duration: 0 mins.
+2025-08-10 20:04:24,660 - INFO - Periodic state check and data save complete.
+2025-08-10 20:04:39,656 - INFO - Periodic state check and data save complete.
+2025-08-10 20:04:42,719 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:04:43,423 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:04:43,990 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:04:44,605 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:04:51,620 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) returned. Duration: 2 mins.
+2025-08-10 20:04:54,659 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) is now IN_USE.
+2025-08-10 20:04:54,660 - INFO - Periodic state check and data save complete.
+2025-08-10 20:05:09,668 - INFO - Periodic state check and data save complete.
+2025-08-10 20:05:24,693 - INFO - Periodic state check and data save complete.
+2025-08-10 20:05:26,000 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) returned. Duration: 1 mins.
+2025-08-10 20:05:39,695 - INFO - Periodic state check and data save complete.
+2025-08-10 20:05:54,684 - INFO - Periodic state check and data save complete.
+2025-08-10 20:06:09,705 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) is now IN_USE.
+2025-08-10 20:06:09,706 - INFO - Periodic state check and data save complete.
+2025-08-10 20:06:24,698 - INFO - Periodic state check and data save complete.
+2025-08-10 20:06:26,002 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) returned. Duration: 0 mins.
+2025-08-10 20:06:39,698 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) is now IN_USE.
+2025-08-10 20:06:39,699 - INFO - Periodic state check and data save complete.
+2025-08-10 20:06:39,945 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) returned. Duration: 0 mins.
+2025-08-10 20:06:54,714 - INFO - Periodic state check and data save complete.
+2025-08-10 20:07:09,723 - INFO - Periodic state check and data save complete.
+2025-08-10 20:07:24,728 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) is now IN_USE.
+2025-08-10 20:07:24,729 - INFO - Periodic state check and data save complete.
+2025-08-10 20:07:39,723 - INFO - Periodic state check and data save complete.
+2025-08-10 20:07:39,946 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) returned. Duration: 0 mins.
+2025-08-10 20:07:54,744 - INFO - Periodic state check and data save complete.
+2025-08-10 20:08:09,757 - INFO - Periodic state check and data save complete.
+2025-08-10 20:08:24,747 - INFO - Periodic state check and data save complete.
+2025-08-10 20:08:39,773 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) is now IN_USE.
+2025-08-10 20:08:39,774 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) is now IN_USE.
+2025-08-10 20:08:39,774 - INFO - Periodic state check and data save complete.
+2025-08-10 20:08:54,422 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:08:54,783 - INFO - Periodic state check and data save complete.
+2025-08-10 20:09:00,973 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) returned. Duration: 0 mins.
+2025-08-10 20:09:09,806 - INFO - Periodic state check and data save complete.
+2025-08-10 20:09:11,621 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) returned. Duration: 1 mins.
+2025-08-10 20:09:24,823 - INFO - Periodic state check and data save complete.
+2025-08-10 20:09:39,845 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) is now IN_USE.
+2025-08-10 20:09:39,846 - INFO - Periodic state check and data save complete.
+2025-08-10 20:09:54,843 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) is now IN_USE.
+2025-08-10 20:09:54,843 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) is now IN_USE.
+2025-08-10 20:09:54,844 - INFO - Periodic state check and data save complete.
+2025-08-10 20:10:09,855 - INFO - Periodic state check and data save complete.
+2025-08-10 20:10:11,625 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) returned. Duration: 0 mins.
+2025-08-10 20:10:24,859 - INFO - Periodic state check and data save complete.
+2025-08-10 20:10:24,976 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) returned. Duration: 1 mins.
+2025-08-10 20:10:39,861 - INFO - Periodic state check and data save complete.
+2025-08-10 20:10:54,863 - INFO - Periodic state check and data save complete.
+2025-08-10 20:11:09,879 - INFO - Periodic state check and data save complete.
+2025-08-10 20:11:16,001 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) returned. Duration: 2 mins.
+2025-08-10 20:11:24,892 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) is now IN_USE.
+2025-08-10 20:11:24,894 - INFO - Periodic state check and data save complete.
+2025-08-10 20:11:39,908 - INFO - Periodic state check and data save complete.
+2025-08-10 20:11:41,625 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) returned. Duration: 0 mins.
+2025-08-10 20:11:54,908 - INFO - Periodic state check and data save complete.
+2025-08-10 20:12:09,905 - INFO - Periodic state check and data save complete.
+2025-08-10 20:12:24,899 - INFO - Periodic state check and data save complete.
+2025-08-10 20:12:39,900 - INFO - Periodic state check and data save complete.
+2025-08-10 20:12:54,911 - INFO - Periodic state check and data save complete.
+2025-08-10 20:13:09,931 - INFO - Periodic state check and data save complete.
+2025-08-10 20:13:24,942 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) is now IN_USE.
+2025-08-10 20:13:24,943 - INFO - Periodic state check and data save complete.
+2025-08-10 20:13:39,960 - INFO - Periodic state check and data save complete.
+2025-08-10 20:13:54,978 - INFO - Periodic state check and data save complete.
+2025-08-10 20:14:01,933 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:14:09,979 - INFO - Periodic state check and data save complete.
+2025-08-10 20:14:11,611 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:14:24,992 - INFO - Periodic state check and data save complete.
+2025-08-10 20:14:40,000 - INFO - Periodic state check and data save complete.
+2025-08-10 20:14:55,014 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) is now IN_USE.
+2025-08-10 20:14:55,014 - INFO - Periodic state check and data save complete.
+2025-08-10 20:15:10,033 - INFO - Periodic state check and data save complete.
+2025-08-10 20:15:25,049 - INFO - Periodic state check and data save complete.
+2025-08-10 20:15:31,689 - INFO - STATE CHANGE: Kart 'Kart-999A' (DC:2C:6E:9F:99:9A) returned. Duration: 2 mins.
+2025-08-10 20:15:40,053 - INFO - Periodic state check and data save complete.
+2025-08-10 20:15:40,976 - INFO - STATE CHANGE: Kart 'Kart-309F' (DC:2C:6E:9D:30:9F) returned. Duration: 1 mins.
+2025-08-10 20:15:55,066 - INFO - Periodic state check and data save complete.
+2025-08-10 20:16:10,083 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) is now IN_USE.
+2025-08-10 20:16:10,085 - INFO - Periodic state check and data save complete.
+2025-08-10 20:16:13,039 - INFO - STATE CHANGE: Kart 'Kart-999F' (DC:2C:6E:9F:99:9F) returned. Duration: 0 mins.
+2025-08-10 20:16:25,076 - INFO - Periodic state check and data save complete.
+2025-08-10 20:16:40,078 - INFO - Periodic state check and data save complete.
+2025-08-10 20:16:55,075 - INFO - Periodic state check and data save complete.
+2025-08-10 20:17:10,080 - INFO - Periodic state check and data save complete.
+2025-08-10 20:17:25,095 - INFO - Periodic state check and data save complete.
+2025-08-10 20:17:40,117 - INFO - Periodic state check and data save complete.
+2025-08-10 20:17:55,093 - INFO - Periodic state check and data save complete.
+2025-08-10 20:17:59,269 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:17:59,270 - INFO - Client disconnected: 127.0.0.1
+2025-08-10 20:17:59,379 - INFO - Application shutting down...

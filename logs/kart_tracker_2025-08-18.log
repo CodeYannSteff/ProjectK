@@ -1,0 +1,12 @@
+11:25:33 - Loaded 4 karts, ignoring incompatible fields.
+11:26:09 - Loaded 4 karts, ignoring incompatible fields.
+11:26:09 - Application starting up...
+11:26:11 - Scanner starting...
+11:26:11 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+11:26:11 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+11:26:11 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+11:26:11 - STATE: 'Kart-99B4' changing from STATIONARY -> AWAITING_RIDE
+11:26:19 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+11:26:27 - STATE: 'Kart-99B4' changing from AWAITING_RIDE -> STATIONARY
+11:26:33 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+11:27:13 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY

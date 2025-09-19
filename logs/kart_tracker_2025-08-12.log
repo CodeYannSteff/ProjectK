@@ -1,0 +1,182 @@
+19:23:21 - Loaded 3 karts, ignoring incompatible fields.
+19:23:22 - Application starting up...
+19:23:22 - Scanner starting...
+19:23:47 - New UI client connected.
+19:24:39 - Starting signal test for DC:2C:6E:9F:99:9F...
+19:25:43 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+19:26:00 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+19:26:30 - Starting signal test for DC:2C:6E:9F:99:9F...
+19:27:18 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+19:28:40 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+19:28:48 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+19:29:18 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+19:29:41 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+19:31:05 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+19:31:49 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+19:33:01 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> IN_USE
+19:35:54 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+19:36:14 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+19:41:03 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+19:41:29 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+19:44:00 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+19:44:14 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+19:44:34 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+19:45:04 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+19:45:16 - DISCOVERY: New kart 'DC:2C:6E:9F:99:B4' detected.
+19:46:05 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+19:46:43 - STATE: 'Kart-999F' changing from IN_USE -> STATIONARY
+19:46:43 - RIDE END: 'Kart-999F' returned. Duration: 14 mins.
+19:46:49 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+19:47:15 - STATE: 'Kart-99B4' changing from STATIONARY -> AWAITING_RIDE
+19:47:35 - STATE: 'Kart-99B4' changing from AWAITING_RIDE -> STATIONARY
+19:48:55 - UI client disconnected.
+19:48:55 - Application shutting down...
+19:49:36 - Loaded 4 karts, ignoring incompatible fields.
+19:49:36 - Application starting up...
+19:49:36 - Scanner starting...
+19:49:36 - New UI client connected.
+19:49:39 - New UI client connected.
+19:49:43 - UI client disconnected.
+19:51:50 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+19:52:35 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+19:53:25 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+19:53:31 - STATE: 'Kart-99B4' changing from STATIONARY -> AWAITING_RIDE
+19:54:09 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+19:56:52 - STATE: 'Kart-99B4' changing from AWAITING_RIDE -> IN_USE
+19:57:52 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+19:57:54 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+19:58:44 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+19:59:58 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:04:34 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:04:50 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:09:25 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:09:27 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+20:09:31 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+20:09:59 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:13:10 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+20:13:24 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+20:13:58 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:14:58 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:19:33 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:19:50 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:23:20 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+20:24:24 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:24:35 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+20:25:09 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:28:07 - STATE: 'Kart-99B4' changing from IN_USE -> STATIONARY
+20:28:07 - RIDE END: 'Kart-99B4' returned. Duration: 31 mins.
+20:29:14 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:30:00 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:30:54 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+20:30:54 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+20:33:09 - STATE: 'Kart-99B4' changing from STATIONARY -> AWAITING_RIDE
+20:33:53 - STATE: 'Kart-99B4' changing from AWAITING_RIDE -> STATIONARY
+20:35:03 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:35:49 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:39:48 - STATE: 'Kart-99B4' changing from STATIONARY -> AWAITING_RIDE
+20:40:12 - STATE: 'Kart-99B4' changing from AWAITING_RIDE -> STATIONARY
+20:40:54 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:41:38 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:42:35 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+20:42:41 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+20:49:36 - Performing scheduled scanner restart.
+20:49:36 - Scanner starting...
+20:51:09 - STATE: 'Kart-99B4' changing from STATIONARY -> AWAITING_RIDE
+20:51:15 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:51:33 - STATE: 'Kart-99B4' changing from AWAITING_RIDE -> STATIONARY
+20:52:29 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:53:14 - UI client disconnected.
+20:53:14 - Application shutting down...
+20:53:57 - Added 'revenue' column to 'rides' table.
+20:53:57 - Loaded 4 karts, ignoring incompatible fields.
+20:53:57 - Application starting up...
+20:53:57 - Scanner starting...
+20:53:59 - New UI client connected.
+20:54:02 - New UI client connected.
+20:54:15 - UI client disconnected.
+20:54:16 - New UI client connected.
+20:54:38 - System settings updated by client.
+20:54:41 - UI client disconnected.
+20:54:41 - New UI client connected.
+20:54:57 - UI client disconnected.
+20:54:57 - New UI client connected.
+20:55:04 - System settings updated by client.
+20:55:31 - UI client disconnected.
+20:55:31 - New UI client connected.
+20:55:34 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+20:55:50 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+20:56:58 - STATE: 'Kart-99B4' changing from STATIONARY -> AWAITING_RIDE
+20:58:46 - UI client disconnected.
+20:58:46 - New UI client connected.
+20:58:52 - UI client disconnected.
+20:58:52 - New UI client connected.
+20:58:52 - UI client disconnected.
+20:58:52 - New UI client connected.
+20:58:53 - UI client disconnected.
+20:58:53 - New UI client connected.
+20:58:53 - UI client disconnected.
+20:58:53 - New UI client connected.
+20:58:54 - UI client disconnected.
+20:58:54 - New UI client connected.
+21:00:19 - STATE: 'Kart-99B4' changing from AWAITING_RIDE -> IN_USE
+21:00:53 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+21:02:09 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+21:07:29 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+21:07:59 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+21:08:19 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:08:39 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:09:39 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:09:49 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:10:19 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:10:33 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:11:29 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+21:11:50 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:12:04 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:12:04 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+21:12:16 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+21:12:50 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+21:15:29 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:15:37 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:16:57 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:17:07 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:17:23 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+21:17:37 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:17:39 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+21:17:57 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:19:06 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+21:19:10 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+21:20:54 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:21:30 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:23:14 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+21:23:55 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:24:25 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:24:55 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:24:59 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+21:25:15 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:26:19 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:26:39 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:29:12 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:29:42 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:29:50 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+21:30:04 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:30:12 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:30:20 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+21:30:42 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:31:12 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:31:34 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:32:05 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:33:37 - STATE: 'Kart-999F' changing from STATIONARY -> AWAITING_RIDE
+21:33:57 - STATE: 'Kart-999F' changing from AWAITING_RIDE -> STATIONARY
+21:34:35 - STATE: 'Kart-99B4' changing from IN_USE -> STATIONARY
+21:34:35 - RIDE END: 'Kart-99B4'. Duration: 34 mins. Revenue: $340.00
+21:34:53 - STATE: 'Kart-309F' changing from STATIONARY -> AWAITING_RIDE
+21:35:09 - STATE: 'Kart-999A' changing from STATIONARY -> AWAITING_RIDE
+21:35:39 - STATE: 'Kart-309F' changing from AWAITING_RIDE -> STATIONARY
+21:37:01 - UI client disconnected.
+21:37:01 - New UI client connected.
+21:37:15 - UI client disconnected.
+21:37:15 - New UI client connected.
+21:37:34 - STATE: 'Kart-999A' changing from AWAITING_RIDE -> STATIONARY
+21:39:26 - UI client disconnected.
+21:39:26 - UI client disconnected.
+21:39:26 - Application shutting down...
