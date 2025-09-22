@@ -1,0 +1,354 @@
+10:51:06 - Revenue data saved to JSON file.
+10:51:30 - Revenue data saved to JSON file.
+10:51:40 - Revenue data saved to JSON file.
+10:52:00 - Revenue data saved to JSON file.
+10:53:00 - Am încărcat 4 karturi.
+10:53:00 - Aplicația pornește...
+10:53:00 - Scannerul pornește...
+10:53:00 - Revenue data saved to JSON file.
+10:53:04 - Client nou conectat la interfață.
+10:53:06 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:53:08 - Clientul interfeței s-a deconectat.
+10:56:21 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:56:37 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:58:00 - Revenue data saved to JSON file.
+10:58:21 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:58:21 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:00:09 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:00:35 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:00:49 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:00:53 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:01:03 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:01:05 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:03:00 - Revenue data saved to JSON file.
+11:03:05 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:03:09 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:04:12 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:04:26 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:05:26 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:05:56 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:06:00 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:06:14 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:08:00 - Revenue data saved to JSON file.
+11:08:26 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:08:30 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:10:00 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:10:16 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:11:28 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:11:42 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:13:00 - Revenue data saved to JSON file.
+11:14:51 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:30:31 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:30:31 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:30:31 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:30:31 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> IN_USE
+12:30:31 - Revenue data saved to JSON file.
+12:30:31 - Repornire programată a scannerului.
+12:30:31 - Scannerul pornește...
+12:30:33 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:30:33 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:30:56 - STARE: 'Kart-99B4' se schimbă de la IN_USE -> STATIONARY
+12:30:56 - CURSĂ TERMINATĂ: 'Kart-99B4'. Durată: 0 min. Venit: 0.00 RON
+12:31:00 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:32:58 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:33:06 - Client nou conectat la interfață.
+12:33:14 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:33:18 - Clientul interfeței s-a deconectat.
+12:33:18 - Client nou conectat la interfață.
+12:33:28 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:33:46 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:33:54 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:34:46 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:35:24 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:35:31 - Revenue data saved to JSON file.
+12:35:48 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:36:58 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:37:18 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:38:19 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:38:39 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:38:51 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:39:29 - Clientul interfeței s-a deconectat.
+12:39:29 - Aplicația se oprește...
+12:39:31 - Am încărcat 4 karturi.
+12:39:31 - Aplicația pornește...
+12:39:31 - Scannerul pornește...
+12:39:31 - Revenue data saved to JSON file.
+12:39:33 - Client nou conectat la interfață.
+12:39:40 - Client nou conectat la interfață.
+12:39:40 - Clientul interfeței s-a deconectat.
+12:39:41 - Revenue data saved to JSON file.
+12:39:51 - Revenue data saved to JSON file.
+12:40:01 - Revenue data saved to JSON file.
+12:40:05 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:40:11 - Revenue data saved to JSON file.
+12:40:21 - Revenue data saved to JSON file.
+12:40:31 - Revenue data saved to JSON file.
+12:40:41 - Revenue data saved to JSON file.
+12:40:51 - Revenue data saved to JSON file.
+12:41:01 - Revenue data saved to JSON file.
+12:41:11 - Revenue data saved to JSON file.
+12:41:21 - Revenue data saved to JSON file.
+12:41:31 - Revenue data saved to JSON file.
+12:41:41 - Revenue data saved to JSON file.
+12:41:51 - Revenue data saved to JSON file.
+12:42:01 - Revenue data saved to JSON file.
+12:42:11 - Revenue data saved to JSON file.
+12:42:21 - Revenue data saved to JSON file.
+12:42:31 - Revenue data saved to JSON file.
+12:42:41 - Revenue data saved to JSON file.
+12:42:51 - Revenue data saved to JSON file.
+12:43:01 - Revenue data saved to JSON file.
+12:43:11 - Revenue data saved to JSON file.
+12:43:21 - Revenue data saved to JSON file.
+12:43:31 - Revenue data saved to JSON file.
+12:43:40 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:43:41 - Revenue data saved to JSON file.
+12:43:51 - Revenue data saved to JSON file.
+12:43:54 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:44:01 - Revenue data saved to JSON file.
+12:44:11 - Revenue data saved to JSON file.
+12:44:21 - Revenue data saved to JSON file.
+12:44:26 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:44:31 - Revenue data saved to JSON file.
+12:44:41 - Revenue data saved to JSON file.
+12:44:51 - Revenue data saved to JSON file.
+12:44:56 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:45:02 - Revenue data saved to JSON file.
+12:45:12 - Revenue data saved to JSON file.
+12:45:22 - Revenue data saved to JSON file.
+12:45:32 - Revenue data saved to JSON file.
+12:45:42 - Revenue data saved to JSON file.
+12:45:52 - Revenue data saved to JSON file.
+12:45:54 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:45:58 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:46:02 - Revenue data saved to JSON file.
+12:46:12 - Revenue data saved to JSON file.
+12:46:22 - Revenue data saved to JSON file.
+12:46:32 - Revenue data saved to JSON file.
+12:46:42 - Revenue data saved to JSON file.
+12:46:52 - Revenue data saved to JSON file.
+12:47:02 - Revenue data saved to JSON file.
+12:47:12 - Revenue data saved to JSON file.
+12:47:22 - Revenue data saved to JSON file.
+12:47:32 - Revenue data saved to JSON file.
+12:47:42 - Revenue data saved to JSON file.
+12:47:52 - Revenue data saved to JSON file.
+12:48:02 - Revenue data saved to JSON file.
+12:48:12 - Revenue data saved to JSON file.
+12:48:22 - Revenue data saved to JSON file.
+12:48:32 - Revenue data saved to JSON file.
+12:48:42 - Revenue data saved to JSON file.
+12:48:52 - Revenue data saved to JSON file.
+12:48:59 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:49:02 - Revenue data saved to JSON file.
+12:49:12 - Revenue data saved to JSON file.
+12:49:22 - Revenue data saved to JSON file.
+12:49:31 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:49:32 - Revenue data saved to JSON file.
+12:49:42 - Revenue data saved to JSON file.
+12:49:45 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:49:47 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:49:52 - Revenue data saved to JSON file.
+12:50:02 - Revenue data saved to JSON file.
+12:50:12 - Revenue data saved to JSON file.
+12:50:22 - Revenue data saved to JSON file.
+12:50:32 - Revenue data saved to JSON file.
+12:50:42 - Revenue data saved to JSON file.
+12:50:52 - Revenue data saved to JSON file.
+12:51:02 - Revenue data saved to JSON file.
+12:51:12 - Revenue data saved to JSON file.
+12:51:22 - Revenue data saved to JSON file.
+12:51:32 - Revenue data saved to JSON file.
+12:51:42 - Revenue data saved to JSON file.
+12:51:52 - Revenue data saved to JSON file.
+12:52:02 - Revenue data saved to JSON file.
+12:52:12 - Revenue data saved to JSON file.
+12:52:22 - Revenue data saved to JSON file.
+12:52:32 - Revenue data saved to JSON file.
+12:52:42 - Revenue data saved to JSON file.
+12:52:52 - Revenue data saved to JSON file.
+12:53:02 - Revenue data saved to JSON file.
+12:53:12 - Revenue data saved to JSON file.
+12:53:22 - Revenue data saved to JSON file.
+12:53:32 - Revenue data saved to JSON file.
+12:53:42 - Revenue data saved to JSON file.
+12:53:52 - Revenue data saved to JSON file.
+12:53:53 - Successfully pushed revenue.json to GitHub.
+12:53:53 - Clientul interfeței s-a deconectat.
+12:53:53 - Eroare în procesor: 
+Traceback (most recent call last):
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1279, in close_connection
+    await self.transfer_data_task
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 945, in transfer_data
+    message = await self.read_message()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1015, in read_message
+    frame = await self.read_data_frame(max_size=self.max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1090, in read_data_frame
+    frame = await self.read_frame(max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1147, in read_frame
+    frame = await Frame.read(
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\framing.py", line 71, in read
+    data = await reader(2)
+           ^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 752, in readexactly
+    await self._wait_for_data('readexactly')
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 545, in _wait_for_data
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 332, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 620, in send
+    await self.ensure_open()
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 930, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedError: sent 1012 (service restart); no close frame received
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\websockets.py", line 86, in send
+    await self._send(message)
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 345, in asgi_send
+    raise ClientDisconnected from exc
+uvicorn.protocols.utils.ClientDisconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\LifeOS\Archive\Pixel Forge\Project Karts\ProjectK\main.py", line 338, in processor_task
+    await self.broadcast_kart_updates()
+  File "C:\LifeOS\Archive\Pixel Forge\Project Karts\ProjectK\main.py", line 355, in broadcast_kart_updates
+    await WEBSOCKET_MANAGER.broadcast({"type": "kart_update", "data": sorted([k.to_dict() for k in self.karts.values()], key=lambda x: x['name'])})
+  File "C:\LifeOS\Archive\Pixel Forge\Project Karts\ProjectK\main.py", line 281, in broadcast
+    if conn.client_state == WebSocketState.CONNECTED: await conn.send_json(msg)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\websockets.py", line 176, in send_json
+    await self.send({"type": "websocket.send", "text": text})
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\websockets.py", line 89, in send
+    raise WebSocketDisconnect(code=1006)
+starlette.websockets.WebSocketDisconnect
+12:53:53 - Aplicația se oprește...
+12:53:55 - Am încărcat 4 karturi.
+12:53:55 - Aplicația pornește...
+12:53:55 - Scannerul pornește...
+12:53:55 - Revenue data saved to JSON file.
+12:53:57 - Successfully pushed revenue.json to GitHub.
+12:53:57 - Client nou conectat la interfață.
+12:54:07 - Revenue data saved to JSON file.
+12:54:08 - Successfully pushed revenue.json to GitHub.
+12:54:18 - Revenue data saved to JSON file.
+12:54:20 - Successfully pushed revenue.json to GitHub.
+12:54:30 - Revenue data saved to JSON file.
+12:54:31 - Successfully pushed revenue.json to GitHub.
+12:54:41 - Revenue data saved to JSON file.
+12:54:42 - Successfully pushed revenue.json to GitHub.
+12:54:52 - Revenue data saved to JSON file.
+12:54:54 - Successfully pushed revenue.json to GitHub.
+12:55:04 - Revenue data saved to JSON file.
+12:55:05 - Successfully pushed revenue.json to GitHub.
+12:55:15 - Revenue data saved to JSON file.
+12:55:16 - Successfully pushed revenue.json to GitHub.
+12:55:21 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:55:23 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:55:26 - Revenue data saved to JSON file.
+12:55:28 - Successfully pushed revenue.json to GitHub.
+12:55:34 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:55:36 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:55:38 - Revenue data saved to JSON file.
+12:55:39 - Successfully pushed revenue.json to GitHub.
+12:55:41 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:55:49 - Revenue data saved to JSON file.
+12:55:50 - Successfully pushed revenue.json to GitHub.
+12:56:00 - Revenue data saved to JSON file.
+12:56:02 - Successfully pushed revenue.json to GitHub.
+12:56:04 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:56:12 - Revenue data saved to JSON file.
+12:56:13 - Successfully pushed revenue.json to GitHub.
+12:56:23 - Revenue data saved to JSON file.
+12:56:25 - Successfully pushed revenue.json to GitHub.
+12:56:35 - Revenue data saved to JSON file.
+12:56:36 - Successfully pushed revenue.json to GitHub.
+12:56:46 - Revenue data saved to JSON file.
+12:56:47 - Successfully pushed revenue.json to GitHub.
+12:56:57 - Revenue data saved to JSON file.
+12:56:59 - Successfully pushed revenue.json to GitHub.
+12:57:05 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:57:09 - Revenue data saved to JSON file.
+12:57:10 - Successfully pushed revenue.json to GitHub.
+12:57:10 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+12:57:20 - Revenue data saved to JSON file.
+12:57:22 - Successfully pushed revenue.json to GitHub.
+12:57:32 - Revenue data saved to JSON file.
+12:57:33 - Successfully pushed revenue.json to GitHub.
+12:57:43 - Revenue data saved to JSON file.
+12:57:45 - Successfully pushed revenue.json to GitHub.
+12:57:55 - Revenue data saved to JSON file.
+12:57:56 - Successfully pushed revenue.json to GitHub.
+12:58:06 - Revenue data saved to JSON file.
+12:58:08 - Successfully pushed revenue.json to GitHub.
+12:58:18 - Revenue data saved to JSON file.
+12:58:19 - Successfully pushed revenue.json to GitHub.
+12:58:29 - Revenue data saved to JSON file.
+12:58:30 - Successfully pushed revenue.json to GitHub.
+12:58:40 - Revenue data saved to JSON file.
+12:58:41 - Successfully pushed revenue.json to GitHub.
+12:58:52 - Revenue data saved to JSON file.
+12:58:53 - Successfully pushed revenue.json to GitHub.
+12:59:03 - Revenue data saved to JSON file.
+12:59:04 - Successfully pushed revenue.json to GitHub.
+12:59:14 - Revenue data saved to JSON file.
+12:59:16 - Successfully pushed revenue.json to GitHub.
+12:59:26 - Revenue data saved to JSON file.
+12:59:27 - Successfully pushed revenue.json to GitHub.
+12:59:37 - Revenue data saved to JSON file.
+12:59:39 - Successfully pushed revenue.json to GitHub.
+12:59:49 - Revenue data saved to JSON file.
+12:59:50 - Successfully pushed revenue.json to GitHub.
+13:00:00 - Revenue data saved to JSON file.
+13:00:01 - Successfully pushed revenue.json to GitHub.
+13:00:10 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+13:00:11 - Revenue data saved to JSON file.
+13:00:13 - Successfully pushed revenue.json to GitHub.
+13:00:13 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+13:00:23 - Revenue data saved to JSON file.
+13:00:24 - Successfully pushed revenue.json to GitHub.
+13:00:24 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+13:00:26 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+13:00:34 - Revenue data saved to JSON file.
+13:00:36 - Successfully pushed revenue.json to GitHub.
+13:00:46 - Revenue data saved to JSON file.
+13:00:47 - Successfully pushed revenue.json to GitHub.
+13:00:57 - Revenue data saved to JSON file.
+13:00:58 - Successfully pushed revenue.json to GitHub.
+13:01:08 - Revenue data saved to JSON file.
+13:01:10 - Successfully pushed revenue.json to GitHub.
+13:01:20 - Revenue data saved to JSON file.
+13:01:21 - Successfully pushed revenue.json to GitHub.
+13:01:31 - Revenue data saved to JSON file.
+13:01:33 - Successfully pushed revenue.json to GitHub.
+13:01:43 - Revenue data saved to JSON file.
+13:01:44 - Successfully pushed revenue.json to GitHub.
+13:01:54 - Revenue data saved to JSON file.
+13:01:55 - Successfully pushed revenue.json to GitHub.
+13:02:05 - Revenue data saved to JSON file.
+13:02:06 - Successfully pushed revenue.json to GitHub.
+13:02:16 - Revenue data saved to JSON file.
+13:02:18 - Successfully pushed revenue.json to GitHub.
+13:02:24 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+13:02:28 - Revenue data saved to JSON file.
+13:02:29 - Successfully pushed revenue.json to GitHub.
+13:02:39 - Revenue data saved to JSON file.
+13:02:40 - Successfully pushed revenue.json to GitHub.
+13:02:48 - Clientul interfeței s-a deconectat.
+13:02:48 - Aplicația se oprește...

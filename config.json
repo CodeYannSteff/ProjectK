@@ -14,5 +14,8 @@
     "PRICE_CATEGORIES": {
         "Standard": 1.5
     },
-    "MINIMUM_RIDE_DURATION_FOR_REVENUE": 5
+    "MINIMUM_RIDE_DURATION_FOR_REVENUE": 5,
+    "GITHUB_PUSH_INTERVAL_SECONDS": 300,
+    "GITHUB_CONFIG_FILE": "github_config.json",
+    "REVENUE_FILE": "revenue.json"
 }

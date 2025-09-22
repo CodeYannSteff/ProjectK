@@ -3,48 +3,48 @@
         "mac_address": "DC:2C:6E:9F:99:9F",
         "name": "Kart-999F",
         "status": "STATIONARY",
-        "last_seen": 1755756658.8336349,
-        "last_known_rssi": -49,
+        "last_seen": 1758448949.4113555,
+        "last_known_rssi": -60,
         "is_virtual": false,
         "notes": "",
-        "time_entered_await": 1755756608.6453464,
+        "time_entered_await": 1758447324.68433,
         "category": "Default",
-        "is_online": false
+        "is_online": true
     },
     "DC:2C:6E:9F:99:9A": {
         "mac_address": "DC:2C:6E:9F:99:9A",
         "name": "Kart-999A",
         "status": "STATIONARY",
-        "last_seen": 1755756642.7964156,
-        "last_known_rssi": -46,
+        "last_seen": 1758448960.6657872,
+        "last_known_rssi": -51,
         "is_virtual": false,
         "notes": "",
-        "time_entered_await": 1755756608.6477041,
+        "time_entered_await": 1758447418.8613415,
         "category": "Default",
-        "is_online": false
+        "is_online": true
     },
     "DC:2C:6E:9D:30:9F": {
         "mac_address": "DC:2C:6E:9D:30:9F",
         "name": "Kart-309F",
-        "status": "STATIONARY",
-        "last_seen": 1755756640.7948432,
-        "last_known_rssi": -39,
+        "status": "AWAITING_RIDE",
+        "last_seen": 1758448944.1351771,
+        "last_known_rssi": -127,
         "is_virtual": false,
         "notes": "",
-        "time_entered_await": 1755756608.6507301,
+        "time_entered_await": 1758448944.1351771,
         "category": "Default",
-        "is_online": false
+        "is_online": true
     },
     "DC:2C:6E:9F:99:B4": {
         "mac_address": "DC:2C:6E:9F:99:B4",
         "name": "Kart-99B4",
         "status": "STATIONARY",
-        "last_seen": 1755756614.6843538,
-        "last_known_rssi": -44,
+        "last_seen": 1758448951.4213035,
+        "last_known_rssi": -76,
         "is_virtual": false,
         "notes": "",
-        "time_entered_await": 1755756608.6521444,
+        "time_entered_await": 1758448813.3844533,
         "category": "Standard",
-        "is_online": false
+        "is_online": true
     }
 }

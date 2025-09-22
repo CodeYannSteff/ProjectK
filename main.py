@@ -4,9 +4,12 @@ import time
 import logging
 import os
 import sqlite3
+from contextlib import asynccontextmanager
 from dataclasses import dataclass, field, fields
 from datetime import datetime
 from typing import Dict, List, Optional, Any
+import requests
+import base64
 
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 from fastapi.responses import HTMLResponse, FileResponse, JSONResponse
@@ -34,20 +37,107 @@ DEFAULT_CONFIG = {
         "VIP": 5.0,
         "Implicit": 1.0
     },
-    "MINIMUM_RIDE_DURATION_FOR_REVENUE": 5
+    "MINIMUM_RIDE_DURATION_FOR_REVENUE": 5,
+    "GITHUB_CONFIG_FILE": "github_config.json",
+    "REVENUE_FILE": "revenue.json",
+    "GITHUB_PUSH_INTERVAL_SECONDS": 300
 }
 
 def load_config():
     """Loads configuration from a JSON file, creating it with defaults if it doesn't exist."""
     try:
-        with open(DEFAULT_CONFIG["CONFIG_FILE"], 'r') as f: config = json.load(f)
+        with open(DEFAULT_CONFIG["CONFIG_FILE"], 'r', encoding='utf-8') as f: config = json.load(f)
         # Ensure all default keys are present in the loaded config
         for key, value in DEFAULT_CONFIG.items(): config.setdefault(key, value)
     except (FileNotFoundError, json.JSONDecodeError): config = DEFAULT_CONFIG
-    with open(DEFAULT_CONFIG["CONFIG_FILE"], 'w') as f: json.dump(config, f, indent=4)
+    with open(DEFAULT_CONFIG["CONFIG_FILE"], 'w', encoding='utf-8') as f: json.dump(config, f, indent=4)
     return config
 
 CONFIG = load_config()
+
+# --- GitHub Integration ---
+def load_github_config():
+    """Loads GitHub configuration from a JSON file."""
+    try:
+        with open(CONFIG["GITHUB_CONFIG_FILE"], 'r', encoding='utf-8') as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return None
+
+def push_to_github(file_path, repo_slug, branch, token, commit_message):
+    """Pushes a file to a GitHub repository."""
+    url = f"https://api.github.com/repos/{repo_slug}/contents/{file_path}"
+    headers = {
+        "Authorization": f"token {token}",
+        "Accept": "application/vnd.github.v3+json"
+    }
+
+    try:
+        # Get the file content
+        with open(file_path, 'rb') as f:
+            content = base64.b64encode(f.read()).decode('utf-8')
+
+        # Check if the file already exists to get its SHA
+        get_response = requests.get(url, headers=headers)
+        sha = None
+        if get_response.status_code == 200:
+            sha = get_response.json().get('sha')
+
+        # Create or update the file
+        data = {
+            "message": commit_message,
+            "content": content,
+            "branch": branch
+        }
+        if sha:
+            data['sha'] = sha
+
+        put_response = requests.put(url, headers=headers, json=data)
+        put_response.raise_for_status()
+        LOGGER.info(f"Successfully pushed {file_path} to GitHub.")
+
+    except requests.exceptions.RequestException as e:
+        LOGGER.error(f"Error pushing to GitHub: {e}")
+    except Exception as e:
+        LOGGER.error(f"An unexpected error occurred during GitHub push: {e}")
+
+async def save_revenue_data_to_json():
+    """Fetches revenue summary and saves it to a JSON file."""
+    all_rides = db_get_all_rides()
+    min_duration = CONFIG.get("MINIMUM_RIDE_DURATION_FOR_REVENUE", 0)
+    valid_rides = [r for r in all_rides if r.duration_minutes is not None and r.duration_minutes >= min_duration]
+
+    total_revenue = sum(r.revenue for r in valid_rides if r.revenue is not None)
+    total_rides = len(valid_rides)
+    total_minutes = sum(r.duration_minutes for r in valid_rides if r.duration_minutes is not None)
+    average_ride_value = (total_revenue / total_rides) if total_rides > 0 else 0
+
+    revenue_data = {
+        "total_revenue": total_revenue,
+        "total_rides": total_rides,
+        "total_minutes": total_minutes,
+        "average_ride_value": average_ride_value,
+        "rides": [r.__dict__ for r in valid_rides]
+    }
+
+    with open(CONFIG["REVENUE_FILE"], 'w', encoding='utf-8') as f:
+        json.dump(revenue_data, f, indent=4)
+    LOGGER.info("Revenue data saved to JSON file.")
+
+async def github_pusher_task():
+    """Periodically saves revenue data and pushes it to GitHub."""
+    while True:
+        await save_revenue_data_to_json()
+        github_config = load_github_config()
+        if github_config:
+            push_to_github(
+                CONFIG["REVENUE_FILE"],
+                github_config["REPO_SLUG"],
+                github_config["BRANCH"],
+                github_config["GITHUB_TOKEN"],
+                f"Automated revenue update - {datetime.now()}"
+            )
+        await asyncio.sleep(CONFIG["GITHUB_PUSH_INTERVAL_SECONDS"])
 
 # --- Logging & Database Setup ---
 class UILogHandler(logging.Handler):
@@ -70,7 +160,7 @@ def setup_logging(manager):
         log_dir = CONFIG['LOG_DIRECTORY']
         os.makedirs(log_dir, exist_ok=True)
         # File handler for persistent logs
-        file_handler = logging.FileHandler(os.path.join(log_dir, f"kart_tracker_{datetime.now().strftime('%Y-%m-%d')}.log"))
+        file_handler = logging.FileHandler(os.path.join(log_dir, f"kart_tracker_{datetime.now().strftime('%Y-%m-%d')}.log"), encoding='utf-8')
         file_handler.setFormatter(formatter)
         # Stream handler for console output
         stream_handler = logging.StreamHandler()
@@ -96,7 +186,7 @@ def setup_database():
 
 # --- Data Classes & DB Operations ---
 @dataclass
-class Ride: 
+class Ride:
     id: Optional[int] = None; mac_address: str = ""; start_time: str = ""; end_time: Optional[str] = None; duration_minutes: Optional[int] = None; revenue: Optional[float] = None
 
 @dataclass
@@ -147,12 +237,12 @@ class Kart:
             end_dt = datetime.now()
             start_dt = datetime.fromisoformat(last_ride.start_time)
             duration = round((end_dt - start_dt).total_seconds() / 60)
-            
+
             revenue = 0.0
             if duration >= CONFIG["MINIMUM_RIDE_DURATION_FOR_REVENUE"]:
                 price_per_minute = CONFIG["PRICE_CATEGORIES"].get(self.category, 0)
                 revenue = duration * price_per_minute
-            
+
             last_ride.end_time = end_dt.isoformat()
             last_ride.duration_minutes = duration
             last_ride.revenue = revenue
@@ -203,7 +293,7 @@ class KartTracker:
 
     def load_karts_from_file(self):
         try:
-            with open(CONFIG["KART_DATA_FILE"], 'r') as f: data = json.load(f)
+            with open(CONFIG["KART_DATA_FILE"], 'r', encoding='utf-8') as f: data = json.load(f)
         except (FileNotFoundError, json.JSONDecodeError): return {}
         loaded_karts = {}
         kart_fields = {f.name for f in fields(Kart)}
@@ -212,9 +302,9 @@ class KartTracker:
             loaded_karts[mac] = Kart(**filtered_data)
         if loaded_karts: LOGGER.info(f"Am încărcat {len(loaded_karts)} karturi.")
         return loaded_karts
-    
+
     def save_karts_to_file(self):
-        with open(CONFIG["KART_DATA_FILE"], 'w') as f: json.dump({mac: kart.to_dict() for mac, kart in self.karts.items()}, f, indent=4)
+        with open(CONFIG["KART_DATA_FILE"], 'w', encoding='utf-8') as f: json.dump({mac: kart.to_dict() for mac, kart in self.karts.items()}, f, indent=4)
 
     def _detection_callback(self, device: BLEDevice, ad: AdvertisementData):
         if ad.manufacturer_data.get(CONFIG["MIKROTIK_COMPANY_ID"]): self.ble_queue.put_nowait((device.address, ad.rssi))
@@ -265,19 +355,21 @@ class KartTracker:
         await WEBSOCKET_MANAGER.broadcast({"type": "kart_update", "data": sorted([k.to_dict() for k in self.karts.values()], key=lambda x: x['name'])})
 
 # --- FastAPI App & WebSocket ---
-app = FastAPI()
 KART_TRACKER = KartTracker()
 
-@app.on_event("startup")
-async def startup():
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    # Startup
     LOGGER.info("Aplicația pornește...")
     asyncio.create_task(KART_TRACKER.scanner_task())
     asyncio.create_task(KART_TRACKER.processor_task())
-
-@app.on_event("shutdown")
-async def shutdown():
+    asyncio.create_task(github_pusher_task())
+    yield
+    # Shutdown
     LOGGER.info("Aplicația se oprește...")
     KART_TRACKER.save_karts_to_file()
+
+app = FastAPI(lifespan=lifespan)
 
 @app.get("/")
 async def get_root(): return FileResponse("index.html")
@@ -312,7 +404,7 @@ async def websocket_endpoint(ws: WebSocket):
         await ws.send_json({"type": "config_update", "data": CONFIG})
         await KART_TRACKER.broadcast_kart_updates()
         LOGGER.info("Client nou conectat la interfață.")
-        
+
         while True:
             data = await ws.receive_json()
             action = data.get("action")
@@ -327,7 +419,7 @@ async def websocket_endpoint(ws: WebSocket):
                 settings = data.get("settings", {})
                 for key, value in settings.items():
                     if key in CONFIG: CONFIG[key] = value if isinstance(value, dict) else type(CONFIG[key])(value)
-                with open(CONFIG["CONFIG_FILE"], 'w') as f: json.dump(CONFIG, f, indent=4)
+                with open(CONFIG["CONFIG_FILE"], 'w', encoding='utf-8') as f: json.dump(CONFIG, f, indent=4)
                 await WEBSOCKET_MANAGER.broadcast({"type": "config_update", "data": CONFIG})
                 LOGGER.info("Setările sistemului au fost actualizate de client.")
             elif action == "update_kart_data":
