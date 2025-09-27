@@ -4,18 +4,50 @@
     "CONFIG_FILE": "config.json",
     "LOG_DIRECTORY": "logs",
     "GLOBAL_ABSENCE_RSSI_THRESHOLD": -85,
-    "RIDE_START_CONFIRMATION_SECONDS": 200,
-    "STATE_CHECK_INTERVAL_SECONDS": 50,
-    "CALIBRATION_DURATION_SECONDS": 20,
+    "RIDE_START_CONFIRMATION_SECONDS": 20,
+    "DEVICE_EXPIRATION_SECONDS": 120,
     "LIVE_UI_UPDATE_SECONDS": 2,
     "DATABASE_FILE": "kart_rides.db",
-    "DEVICE_EXPIRATION_SECONDS": 120,
     "PRUNE_KART_THRESHOLD_DAYS": 7,
     "PRICE_CATEGORIES": {
-        "Standard": 1.5
+        "Standard": [
+            {
+                "minutes": 30,
+                "price": 45
+            },
+            {
+                "minutes": 60,
+                "price": 60
+            }
+        ],
+        "Premium": [
+            {
+                "minutes": 15,
+                "price": 40
+            },
+            {
+                "minutes": 30,
+                "price": 70
+            }
+        ],
+        "Implicit": [],
+        "Testing": [
+            {
+                "minutes": 30,
+                "price": 80
+            },
+            {
+                "minutes": 60,
+                "price": 100
+            }
+        ]
     },
-    "MINIMUM_RIDE_DURATION_FOR_REVENUE": 5,
+    "MINIMUM_RIDE_DURATION_FOR_REVENUE": 20,
     "GITHUB_PUSH_INTERVAL_SECONDS": 300,
     "GITHUB_CONFIG_FILE": "github_config.json",
-    "REVENUE_FILE": "revenue.json"
+    "REVENUE_FILE": "revenue.json",
+    "AWAITING_TO_IN_USE_SECONDS": 20,
+    "PRESENCE_CONFIDENCE_THRESHOLD_HIGH": 0.8,
+    "PRESENCE_CONFIDENCE_THRESHOLD_LOW": 0.2,
+    "PRESENCE_CONFIDENCE_STEP": 0.25
 }

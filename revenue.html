@@ -35,7 +35,7 @@
             </div>
         </header>
 
-        <!-- Statistici -->
+        <!-- Statistics -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
             <div class="bg-gray-800 p-6 rounded-lg border border-gray-700"><p class="text-sm text-gray-400">Venit Total</p><p id="total-revenue" class="text-3xl font-bold text-green-400">0.00 RON</p></div>
             <div class="bg-gray-800 p-6 rounded-lg border border-gray-700"><p class="text-sm text-gray-400">Curse Totale</p><p id="total-rides" class="text-3xl font-bold">0</p></div>
@@ -43,13 +43,13 @@
             <div class="bg-gray-800 p-6 rounded-lg border border-gray-700"><p class="text-sm text-gray-400">Valoare Medie Cursă</p><p id="avg-revenue" class="text-3xl font-bold">0.00 RON</p></div>
         </div>
 
-        <!-- Grafice -->
+        <!-- Charts -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
             <div class="chart-container"><canvas id="revenueByDayChart"></canvas></div>
             <div class="chart-container"><canvas id="revenueByKartChart"></canvas></div>
         </div>
 
-        <!-- Lista Curse -->
+        <!-- Ride List -->
         <div>
             <h2 class="text-2xl font-bold mb-4 text-white"><i class="fas fa-list-ol mr-2 text-gray-400"></i>Curse Finalizate</h2>
             <div class="bg-gray-800 rounded-lg border border-gray-700 overflow-hidden">
@@ -63,14 +63,17 @@
         </div>
     </div>
     
-    <!-- Modal Prețuri -->
+    <!-- Pricing Modal -->
     <div id="pricing-modal" class="fixed inset-0 z-50 hidden items-center justify-center modal-backdrop">
-        <div class="bg-gray-800 rounded-lg shadow-xl w-11/12 md:w-1/2 lg:w-1/3 p-6 border border-gray-600">
-            <div class="flex justify-between items-center mb-6"><h2 class="text-2xl font-bold text-white">Configurează Categorii de Preț</h2><button id="close-pricing-btn" class="text-gray-400 hover:text-white text-3xl leading-none">&times;</button></div>
-            <div id="price-category-list" class="space-y-3"></div>
-            <div class="mt-6 flex justify-between">
-                <button id="add-category-btn" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2 px-4 rounded-lg transition duration-300">Adaugă Categorie</button>
-                <button id="save-prices-btn" class="bg-green-600 hover:bg-green-500 text-white font-bold py-2 px-4 rounded-lg transition duration-300">Salvează Prețurile</button>
+        <div class="bg-gray-800 rounded-lg shadow-xl w-11/12 md:w-2/3 lg:w-1/2 p-6 border border-gray-600 max-h-[90vh] flex flex-col">
+            <div class="flex justify-between items-center mb-6 flex-shrink-0">
+                <h2 class="text-2xl font-bold text-white">Configurează Categorii de Preț</h2>
+                <button id="close-pricing-btn" class="text-gray-400 hover:text-white text-3xl leading-none">&times;</button>
+            </div>
+            <div id="price-category-list" class="space-y-4 overflow-y-auto flex-grow pr-2"></div>
+            <div class="mt-6 flex justify-between flex-shrink-0">
+                <button id="add-category-btn" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2 px-4 rounded-lg transition duration-300"><i class="fas fa-plus mr-2"></i>Adaugă Categorie</button>
+                <button id="save-prices-btn" class="bg-green-600 hover:bg-green-500 text-white font-bold py-2 px-4 rounded-lg transition duration-300"><i class="fas fa-save mr-2"></i>Salvează Prețurile</button>
             </div>
         </div>
     </div>
@@ -78,19 +81,13 @@
     <script>
     document.addEventListener('DOMContentLoaded', () => {
         const WS_URL = `ws://${window.location.host}/ws`;
-        let ws;
-        let revenueByDayChart, revenueByKartChart;
+        let ws, revenueByDayChart, revenueByKartChart;
         let allRides = [], allKarts = {};
-
-        const totalRevenueEl = document.getElementById('total-revenue');
-        const totalRidesEl = document.getElementById('total-rides');
-        const totalMinutesEl = document.getElementById('total-minutes');
-        const avgRevenueEl = document.getElementById('avg-revenue');
-        const rideListBody = document.getElementById('ride-list-body');
-        const pricingModal = document.getElementById('pricing-modal');
-        const priceCategoryList = document.getElementById('price-category-list');
-        
         let currentConfig = {};
+
+        const [totalRevenueEl, totalRidesEl, totalMinutesEl, avgRevenueEl, rideListBody, pricingModal, priceCategoryList] = [
+            'total-revenue', 'total-rides', 'total-minutes', 'avg-revenue', 'ride-list-body', 'pricing-modal', 'price-category-list'
+        ].map(id => document.getElementById(id));
 
         function connect() {
             ws = new WebSocket(WS_URL);
@@ -104,21 +101,18 @@
                 } else if (message.type === 'config_update') {
                     currentConfig = message.data;
                     populatePriceEditor();
-                    updateDashboard(); // Recalculate with new config
+                    ws.send(JSON.stringify({ action: 'get_revenue_data' })); // Refresh data to recalculate revenues
                 }
             };
             ws.onclose = () => { console.log('Revenue WS deconectat. Reconectare...'); setTimeout(connect, 3000); };
             ws.onerror = (error) => { console.error('Eroare WebSocket:', error); ws.close(); };
         }
         
-        function sendWsMessage(data) {
-            if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(data));
-        }
+        function sendWsMessage(data) { if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(data)); }
 
         function updateDashboard() {
             const minDuration = currentConfig.MINIMUM_RIDE_DURATION_FOR_REVENUE || 0;
             const validRides = allRides.filter(r => r.duration_minutes >= minDuration);
-
             const totalRevenue = validRides.reduce((sum, r) => sum + (r.revenue || 0), 0);
             const totalMinutes = validRides.reduce((sum, r) => sum + (r.duration_minutes || 0), 0);
             
@@ -133,111 +127,73 @@
         }
 
         function populateRideList(rides) {
-            rideListBody.innerHTML = '';
-            if (rides.length === 0) {
-                rideListBody.innerHTML = `<tr><td colspan="4" class="text-center py-4 text-gray-400">Nu s-au găsit curse finalizate.</td></tr>`;
-                return;
-            }
+            rideListBody.innerHTML = rides.length ? '' : `<tr><td colspan="4" class="text-center py-4 text-gray-400">Nu s-au găsit curse finalizate.</td></tr>`;
             rides.forEach(ride => {
                 const kartName = allKarts[ride.mac_address]?.name || 'Kart Necunoscut';
-                const row = document.createElement('tr');
-                row.className = 'hover:bg-gray-700';
-                row.innerHTML = `
-                    <td class="px-6 py-4 whitespace-nowrap text-sm font-semibold text-white">${kartName}</td>
-                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">${new Date(ride.start_time).toLocaleString('ro-RO')}</td>
-                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">${ride.duration_minutes} min</td>
-                    <td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-green-400">${(ride.revenue || 0).toFixed(2)} RON</td>
-                `;
-                rideListBody.appendChild(row);
+                rideListBody.innerHTML += `<tr class="hover:bg-gray-700"><td class="px-6 py-4 whitespace-nowrap text-sm font-semibold text-white">${kartName}</td><td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">${new Date(ride.start_time).toLocaleString('ro-RO')}</td><td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">${ride.duration_minutes} min</td><td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-green-400">${(ride.revenue || 0).toFixed(2)} RON</td></tr>`;
             });
         }
 
-        const chartOptions = {
-            responsive: true, maintainAspectRatio: false,
-            scales: { y: { beginAtZero: true, ticks: { color: '#9ca3af' }, grid: { color: '#374151' } }, x: { ticks: { color: '#9ca3af' }, grid: { color: '#374151' } } },
-            plugins: { legend: { labels: { color: '#d1d5db' } } }
-        };
-
+        const chartOptions = { responsive: true, maintainAspectRatio: false, scales: { y: { beginAtZero: true, ticks: { color: '#9ca3af' }, grid: { color: '#374151' } }, x: { ticks: { color: '#9ca3af' }, grid: { color: '#374151' } } }, plugins: { legend: { labels: { color: '#d1d5db' } } } };
         function renderRevenueByDayChart(rides) {
-            const revenueByDay = rides.reduce((acc, ride) => {
-                const day = new Date(ride.start_time).toISOString().split('T')[0];
-                acc[day] = (acc[day] || 0) + (ride.revenue || 0);
-                return acc;
-            }, {});
+            const revenueByDay = rides.reduce((acc, ride) => { const day = ride.start_time.split('T')[0]; acc[day] = (acc[day] || 0) + (ride.revenue || 0); return acc; }, {});
             const sortedDays = Object.keys(revenueByDay).sort();
-            const data = {
-                labels: sortedDays,
-                datasets: [{ label: 'Venit pe Zi (RON)', data: sortedDays.map(day => revenueByDay[day]), backgroundColor: 'rgba(52, 211, 153, 0.5)', borderColor: 'rgba(52, 211, 153, 1)', borderWidth: 1, tension: 0.1 }]
-            };
+            const data = { labels: sortedDays, datasets: [{ label: 'Venit pe Zi (RON)', data: sortedDays.map(day => revenueByDay[day]), backgroundColor: 'rgba(52, 211, 153, 0.5)', borderColor: 'rgba(52, 211, 153, 1)', borderWidth: 1, tension: 0.1 }] };
             if (revenueByDayChart) revenueByDayChart.destroy();
-            revenueByDayChart = new Chart(document.getElementById('revenueByDayChart'), { type: 'bar', data, options: chartOptions });
+            revenueByDayChart = new Chart('revenueByDayChart', { type: 'bar', data, options: chartOptions });
         }
-
         function renderRevenueByKartChart(rides) {
-            const revenueByKart = rides.reduce((acc, ride) => {
-                const kartName = allKarts[ride.mac_address]?.name || 'Necunoscut';
-                acc[kartName] = (acc[kartName] || 0) + (ride.revenue || 0);
-                return acc;
-            }, {});
-            const data = {
-                labels: Object.keys(revenueByKart),
-                datasets: [{ label: 'Venit pe Kart (RON)', data: Object.values(revenueByKart), backgroundColor: ['#3b82f6', '#8b5cf6', '#ec4899', '#f97316', '#14b8a6', '#facc15'] }]
-            };
+            const revenueByKart = rides.reduce((acc, ride) => { const name = allKarts[ride.mac_address]?.name || 'Necunoscut'; acc[name] = (acc[name] || 0) + (ride.revenue || 0); return acc; }, {});
+            const data = { labels: Object.keys(revenueByKart), datasets: [{ label: 'Venit pe Kart (RON)', data: Object.values(revenueByKart), backgroundColor: ['#3b82f6','#8b5cf6','#ec4899','#f97316','#14b8a6','#facc15'] }] };
             if (revenueByKartChart) revenueByKartChart.destroy();
-            revenueByKartChart = new Chart(document.getElementById('revenueByKartChart'), { type: 'doughnut', data, options: { ...chartOptions, scales: {} } });
+            revenueByKartChart = new Chart('revenueByKartChart', { type: 'doughnut', data, options: { ...chartOptions, scales: {} } });
         }
         
+        function createTierRow(tier = { minutes: '', price: '' }) {
+            const div = document.createElement('div');
+            div.className = 'flex items-center gap-2 tier-row';
+            div.innerHTML = `<input type="number" value="${tier.minutes}" class="w-24 bg-gray-600 border-gray-500 rounded-md p-2 text-white tier-minutes" placeholder="Minute"><span class="text-gray-400">min</span><input type="number" value="${tier.price}" step="0.01" class="w-24 bg-gray-600 border-gray-500 rounded-md p-2 text-white tier-price" placeholder="Preț (RON)"><span class="text-gray-400">RON</span><button type="button" class="ml-auto text-red-500 hover:text-red-400 remove-tier-btn text-2xl" title="Șterge Nivel">&times;</button>`;
+            return div;
+        }
+
+        function createCategoryContainer(name = 'Categorie Nouă', tiers = []) {
+            const container = document.createElement('div');
+            container.className = 'p-4 bg-gray-900 rounded-lg border border-gray-700 space-y-3 category-container';
+            container.innerHTML = `<div class="flex items-center gap-3"><input type="text" value="${name}" class="flex-grow bg-gray-700 border-gray-600 rounded-md p-2 text-white font-bold category-name" placeholder="Nume Categorie"><button type="button" class="text-red-500 hover:text-red-400 remove-category-btn text-2xl font-bold" title="Șterge Categorie">&times;</button></div><div class="space-y-2 pl-4 border-l-2 border-gray-700 tiers-list"></div><div class="pt-2"><button type="button" class="bg-cyan-600 hover:bg-cyan-500 text-white text-sm font-bold py-1 px-3 rounded-lg add-tier-btn"><i class="fas fa-plus mr-1"></i>Adaugă Nivel</button></div>`;
+            const tiersContainer = container.querySelector('.tiers-list');
+            (tiers.length > 0 ? tiers : [{ minutes: '', price: '' }]).forEach(tier => tiersContainer.appendChild(createTierRow(tier)));
+            return container;
+        }
+
         function populatePriceEditor() {
             priceCategoryList.innerHTML = '';
             const categories = currentConfig.PRICE_CATEGORIES || {};
-            Object.entries(categories).forEach(([name, price]) => {
-                const div = document.createElement('div');
-                div.className = 'flex items-center gap-2';
-                div.innerHTML = `
-                    <input type="text" value="${name}" class="flex-1 bg-gray-700 border-gray-600 rounded-md p-2 text-white category-name" placeholder="Nume Categorie">
-                    <input type="number" value="${price}" step="0.01" class="w-28 bg-gray-700 border-gray-600 rounded-md p-2 text-white category-price" placeholder="Preț/min">
-                    <button class="text-red-500 hover:text-red-400 remove-category-btn text-2xl">&times;</button>
-                `;
-                priceCategoryList.appendChild(div);
-            });
+            Object.entries(categories).forEach(([name, tiers]) => priceCategoryList.appendChild(createCategoryContainer(name, tiers)));
         }
         
         document.getElementById('open-pricing-btn').addEventListener('click', () => pricingModal.classList.add('flex') & pricingModal.classList.remove('hidden'));
         document.getElementById('close-pricing-btn').addEventListener('click', () => pricingModal.classList.remove('flex') & pricingModal.classList.add('hidden'));
-        
-        document.getElementById('add-category-btn').addEventListener('click', () => {
-            const div = document.createElement('div');
-            div.className = 'flex items-center gap-2';
-            div.innerHTML = `
-                <input type="text" class="flex-1 bg-gray-700 border-gray-600 rounded-md p-2 text-white category-name" placeholder="Categorie Nouă">
-                <input type="number" step="0.01" class="w-28 bg-gray-700 border-gray-600 rounded-md p-2 text-white category-price" placeholder="0.00">
-                <button class="text-red-500 hover:text-red-400 remove-category-btn text-2xl">&times;</button>
-            `;
-            priceCategoryList.appendChild(div);
-        });
-        
+        document.getElementById('add-category-btn').addEventListener('click', () => priceCategoryList.appendChild(createCategoryContainer()));
         priceCategoryList.addEventListener('click', e => {
-            if (e.target.classList.contains('remove-category-btn')) {
-                e.target.parentElement.remove();
-            }
+            if (e.target.closest('.remove-category-btn')) e.target.closest('.category-container').remove();
+            if (e.target.closest('.remove-tier-btn')) e.target.closest('.tier-row').remove();
+            if (e.target.closest('.add-tier-btn')) e.target.closest('.category-container').querySelector('.tiers-list').appendChild(createTierRow());
         });
         
         document.getElementById('save-prices-btn').addEventListener('click', () => {
             const newPrices = {};
-            priceCategoryList.querySelectorAll('div.flex').forEach(row => {
-                const nameInput = row.querySelector('.category-name');
-                const priceInput = row.querySelector('.category-price');
-                if (nameInput && priceInput) {
-                    const name = nameInput.value.trim();
-                    const price = parseFloat(priceInput.value);
-                    if (name && !isNaN(price)) {
-                        newPrices[name] = price;
-                    }
-                }
+            priceCategoryList.querySelectorAll('.category-container').forEach(cat => {
+                const name = cat.querySelector('.category-name').value.trim();
+                if (!name) return;
+                newPrices[name] = [];
+                cat.querySelectorAll('.tier-row').forEach(tierRow => {
+                    const minutes = parseInt(tierRow.querySelector('.tier-minutes').value, 10);
+                    const price = parseFloat(tierRow.querySelector('.tier-price').value);
+                    if (!isNaN(minutes) && !isNaN(price) && minutes > 0) newPrices[name].push({ minutes, price });
+                });
             });
-            
-            const newConfig = { ...currentConfig, PRICE_CATEGORIES: newPrices };
-            sendWsMessage({ action: 'update_settings', settings: newConfig });
+            if (!newPrices.hasOwnProperty('Implicit')) newPrices['Implicit'] = [];
+            sendWsMessage({ action: 'update_settings', settings: { ...currentConfig, PRICE_CATEGORIES: newPrices } });
             pricingModal.classList.remove('flex') & pricingModal.classList.add('hidden');
         });
 

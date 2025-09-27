@@ -1,0 +1,575 @@
+10:06:18 - Am încărcat 4 karturi.
+10:06:18 - Aplicația pornește...
+10:06:18 - Scannerul pornește...
+10:06:18 - Eroare scanner: [WinError -2147020577] The device is not ready for use.. Repornire în 10s.
+10:06:18 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> IN_USE
+10:06:18 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> IN_USE
+10:06:18 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:06:18 - Revenue data saved to JSON file.
+10:06:19 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:06:28 - Scannerul pornește...
+10:06:28 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:06:28 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> IN_USE
+10:06:37 - Aplicația se oprește...
+10:06:39 - Am încărcat 4 karturi.
+10:06:39 - Aplicația pornește...
+10:06:39 - Scannerul pornește...
+10:06:39 - Eroare scanner: [WinError -2147020577] The device is not ready for use.. Repornire în 10s.
+10:06:39 - Revenue data saved to JSON file.
+10:06:40 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:06:43 - Client nou conectat la interfață.
+10:06:49 - Scannerul pornește...
+10:06:49 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:06:59 - Scannerul pornește...
+10:06:59 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:07:09 - Scannerul pornește...
+10:07:09 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:07:19 - Scannerul pornește...
+10:07:19 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:07:29 - Scannerul pornește...
+10:07:29 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:07:29 - Clientul interfeței s-a deconectat.
+10:07:29 - Aplicația se oprește...
+10:07:31 - Am încărcat 4 karturi.
+10:07:31 - Aplicația pornește...
+10:07:32 - Scannerul pornește...
+10:07:32 - Eroare scanner: [WinError -2147020577] The device is not ready for use.. Repornire în 10s.
+10:07:32 - Revenue data saved to JSON file.
+10:07:32 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:07:33 - Client nou conectat la interfață.
+10:07:42 - Scannerul pornește...
+10:07:42 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:07:52 - Scannerul pornește...
+10:07:52 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:07:59 - Clientul interfeței s-a deconectat.
+10:07:59 - Aplicația se oprește...
+10:12:55 - Am încărcat 4 karturi.
+10:12:55 - Aplicația pornește...
+10:12:55 - Scannerul pornește...
+10:12:55 - Eroare scanner: [WinError -2147020577] The device is not ready for use.. Repornire în 10s.
+10:12:55 - Revenue data saved to JSON file.
+10:12:56 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:13:02 - Client nou conectat la interfață.
+10:13:05 - Scannerul pornește...
+10:13:05 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:13:05 - Client nou conectat la interfață.
+10:13:15 - Scannerul pornește...
+10:13:15 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:13:25 - Scannerul pornește...
+10:13:25 - Eroare scanner: Scanner already started. Repornire în 10s.
+10:13:28 - Clientul interfeței s-a deconectat.
+10:13:28 - Clientul interfeței s-a deconectat.
+10:13:29 - Aplicația se oprește...
+10:13:30 - Am încărcat 4 karturi.
+10:13:30 - Aplicația pornește...
+10:13:30 - Scannerul pornește...
+10:13:30 - Revenue data saved to JSON file.
+10:13:31 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:13:32 - Client nou conectat la interfață.
+10:13:32 - Client nou conectat la interfață.
+10:13:34 - STARE: 'Kart-99B4' se schimbă de la IN_USE -> STATIONARY
+10:13:34 - CURSĂ TERMINATĂ: 'Kart-99B4'. Durată: 7 min. Venit: 10.50 RON
+10:13:34 - STARE: 'Kart-999F' se schimbă de la IN_USE -> STATIONARY
+10:13:34 - CURSĂ TERMINATĂ: 'Kart-999F'. Durată: 7 min. Venit: 0.00 RON
+10:13:40 - Client nou conectat la interfață.
+10:14:03 - Clientul interfeței s-a deconectat.
+10:14:03 - Client nou conectat la interfață.
+10:14:03 - Clientul interfeței s-a deconectat.
+10:14:03 - Client nou conectat la interfață.
+10:14:03 - Clientul interfeței s-a deconectat.
+10:14:03 - Client nou conectat la interfață.
+10:14:22 - STARE: 'Kart-999A' se schimbă de la IN_USE -> STATIONARY
+10:14:22 - CURSĂ TERMINATĂ: 'Kart-999A'. Durată: 8 min. Venit: 0.00 RON
+10:14:28 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+10:14:28 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 777 min. Venit: 0.00 RON
+10:16:53 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:17:53 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:18:31 - Revenue data saved to JSON file.
+10:18:32 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:18:32 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:19:22 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:22:15 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:22:49 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:23:32 - Revenue data saved to JSON file.
+10:23:33 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:24:23 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:25:07 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:26:08 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:26:08 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:26:14 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:26:20 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:28:22 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:28:22 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:28:33 - Revenue data saved to JSON file.
+10:28:34 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:28:34 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:29:04 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:29:28 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:30:01 - Clientul interfeței s-a deconectat.
+10:34:11 - Clientul interfeței s-a deconectat.
+10:34:11 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:34:11 - Eroare în procesor: 
+Traceback (most recent call last):
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 945, in transfer_data
+    message = await self.read_message()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1015, in read_message
+    frame = await self.read_data_frame(max_size=self.max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1090, in read_data_frame
+    frame = await self.read_frame(max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1147, in read_frame
+    frame = await Frame.read(
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\framing.py", line 71, in read
+    data = await reader(2)
+           ^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 750, in readexactly
+    raise exceptions.IncompleteReadError(incomplete, n)
+asyncio.exceptions.IncompleteReadError: 0 bytes read on a total of 2 expected bytes
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 332, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 620, in send
+    await self.ensure_open()
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 921, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedError: no close frame received or sent
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\websockets.py", line 86, in send
+    await self._send(message)
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 345, in asgi_send
+    raise ClientDisconnected from exc
+uvicorn.protocols.utils.ClientDisconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\LifeOS\Archive\Pixel Forge\Project Karts\ProjectK\main.py", line 338, in processor_task
+    await self.broadcast_kart_updates()
+  File "C:\LifeOS\Archive\Pixel Forge\Project Karts\ProjectK\main.py", line 355, in broadcast_kart_updates
+    await WEBSOCKET_MANAGER.broadcast({"type": "kart_update", "data": sorted([k.to_dict() for k in self.karts.values()], key=lambda x: x['name'])})
+  File "C:\LifeOS\Archive\Pixel Forge\Project Karts\ProjectK\main.py", line 281, in broadcast
+    if conn.client_state == WebSocketState.CONNECTED: await conn.send_json(msg)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\websockets.py", line 176, in send_json
+    await self.send({"type": "websocket.send", "text": text})
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\websockets.py", line 89, in send
+    raise WebSocketDisconnect(code=1006)
+starlette.websockets.WebSocketDisconnect
+10:34:11 - Revenue data saved to JSON file.
+10:34:12 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:34:12 - Clientul interfeței s-a deconectat.
+10:34:14 - Client nou conectat la interfață.
+10:34:14 - Client nou conectat la interfață.
+10:34:14 - Client nou conectat la interfață.
+10:34:16 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:34:16 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:34:16 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:34:16 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:34:16 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:34:16 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:34:27 - Clientul interfeței s-a deconectat.
+10:34:27 - Clientul interfeței s-a deconectat.
+10:34:32 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:35:01 - Clientul interfeței s-a deconectat.
+10:35:01 - Aplicația se oprește...
+10:35:05 - Am încărcat 4 karturi.
+10:35:05 - Aplicația pornește...
+10:35:05 - Scannerul pornește...
+10:35:05 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+10:35:05 - Revenue data saved to JSON file.
+10:35:06 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:35:06 - Client nou conectat la interfață.
+10:35:11 - Clientul interfeței s-a deconectat.
+10:35:11 - Aplicația se oprește...
+10:35:20 - Am încărcat 4 karturi.
+10:35:20 - Aplicația pornește...
+10:35:20 - Scannerul pornește...
+10:35:20 - Revenue data saved to JSON file.
+10:35:21 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:35:21 - Client nou conectat la interfață.
+10:35:24 - Client nou conectat la interfață.
+10:35:34 - Clientul interfeței s-a deconectat.
+10:35:34 - Client nou conectat la interfață.
+10:35:41 - Clientul interfeței s-a deconectat.
+10:35:41 - Client nou conectat la interfață.
+10:35:48 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+10:35:48 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 1 min. Venit: 0.00 RON
+10:35:58 - Clientul interfeței s-a deconectat.
+10:35:58 - Client nou conectat la interfață.
+10:37:18 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:37:30 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> IN_USE
+10:37:44 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:37:46 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:38:14 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:38:18 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:38:33 - Kart virtual 'VIRTUAL:0001' creat.
+10:38:40 - Pornire test semnal pentru VIRTUAL:0001...
+10:39:04 - STARE: 'Kart-999A' se schimbă de la IN_USE -> STATIONARY
+10:39:04 - CURSĂ TERMINATĂ: 'Kart-999A'. Durată: 2 min. Venit: 0.00 RON
+10:39:09 - Kartul 'Kart Virtual 0001' a fost șters.
+10:39:22 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:39:32 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+10:39:38 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+10:39:38 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 0 min. Venit: 0.00 RON
+10:40:21 - Revenue data saved to JSON file.
+10:40:22 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:43:08 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:43:20 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> IN_USE
+10:43:34 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:43:44 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> IN_USE
+10:44:23 - STARE: 'Kart-999A' se schimbă de la IN_USE -> STATIONARY
+10:44:23 - CURSĂ TERMINATĂ: 'Kart-999A'. Durată: 1 min. Venit: 0.00 RON
+10:44:43 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:44:53 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+10:45:22 - Revenue data saved to JSON file.
+10:45:23 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:45:27 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+10:45:27 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 1 min. Venit: 0.00 RON
+10:47:25 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:47:29 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:49:32 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:49:42 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+10:50:23 - Revenue data saved to JSON file.
+10:50:24 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:50:48 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+10:50:48 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 1 min. Venit: 0.00 RON
+10:53:44 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:53:46 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:53:48 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:53:52 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+10:55:08 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:55:18 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> IN_USE
+10:55:22 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:55:24 - Revenue data saved to JSON file.
+10:55:25 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+10:55:33 - STARE: 'Kart-999A' se schimbă de la IN_USE -> STATIONARY
+10:55:33 - CURSĂ TERMINATĂ: 'Kart-999A'. Durată: 0 min. Venit: 0.00 RON
+10:55:33 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+10:56:13 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+10:56:13 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 1 min. Venit: 0.00 RON
+10:58:33 - STARE: 'Kart-99B4' se schimbă de la IN_USE -> STATIONARY
+10:58:33 - CURSĂ TERMINATĂ: 'Kart-99B4'. Durată: 15 min. Venit: 45.00 RON
+10:59:37 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+10:59:47 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> IN_USE
+11:00:23 - STARE: 'Kart-999A' se schimbă de la IN_USE -> STATIONARY
+11:00:23 - CURSĂ TERMINATĂ: 'Kart-999A'. Durată: 1 min. Venit: 0.00 RON
+11:00:25 - Revenue data saved to JSON file.
+11:00:26 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:00:33 - Clientul interfeței s-a deconectat.
+11:00:33 - Client nou conectat la interfață.
+11:00:42 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:00:52 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+11:00:53 - Clientul interfeței s-a deconectat.
+11:00:53 - Clientul interfeței s-a deconectat.
+11:00:53 - Aplicația se oprește...
+11:00:56 - Am încărcat 4 karturi.
+11:00:56 - Aplicația pornește...
+11:00:56 - Scannerul pornește...
+11:00:56 - Revenue data saved to JSON file.
+11:00:57 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:00:57 - Client nou conectat la interfață.
+11:00:57 - Client nou conectat la interfață.
+11:01:28 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+11:01:28 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 1 min. Venit: 0.00 RON
+11:01:41 - Clientul interfeței s-a deconectat.
+11:01:41 - Clientul interfeței s-a deconectat.
+11:01:41 - Aplicația se oprește...
+11:01:41 - Scanner oprit pentru ciclul de repornire.
+11:01:43 - Am încărcat 4 karturi.
+11:01:43 - Aplicația pornește...
+11:01:43 - Scannerul pornește...
+11:01:43 - Revenue data saved to JSON file.
+11:01:44 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:01:44 - Client nou conectat la interfață.
+11:01:44 - Client nou conectat la interfață.
+11:01:46 - Client nou conectat la interfață.
+11:03:39 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:03:49 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> IN_USE
+11:04:23 - STARE: 'Kart-99B4' se schimbă de la IN_USE -> STATIONARY
+11:04:23 - CURSĂ TERMINATĂ: 'Kart-99B4'. Durată: 1 min. Venit: 0.00 RON
+11:05:58 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:06:08 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> IN_USE
+11:06:32 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:06:42 - STARE: 'Kart-999A' se schimbă de la IN_USE -> STATIONARY
+11:06:42 - CURSĂ TERMINATĂ: 'Kart-999A'. Durată: 1 min. Venit: 0.00 RON
+11:06:42 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+11:06:44 - Revenue data saved to JSON file.
+11:06:45 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:07:17 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+11:07:17 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 1 min. Venit: 0.00 RON
+11:08:43 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:08:53 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> IN_USE
+11:09:13 - STARE: 'Kart-99B4' se schimbă de la IN_USE -> STATIONARY
+11:09:13 - CURSĂ TERMINATĂ: 'Kart-99B4'. Durată: 0 min. Venit: 0.00 RON
+11:11:14 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:11:16 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:11:18 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:11:28 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> IN_USE
+11:11:38 - STARE: 'Kart-999A' se schimbă de la IN_USE -> STATIONARY
+11:11:38 - CURSĂ TERMINATĂ: 'Kart-999A'. Durată: 0 min. Venit: 0.00 RON
+11:11:45 - Revenue data saved to JSON file.
+11:11:46 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:11:52 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:12:02 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+11:12:38 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+11:12:38 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 1 min. Venit: 0.00 RON
+11:14:04 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:14:08 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:16:46 - Revenue data saved to JSON file.
+11:16:47 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:17:43 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:17:53 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+11:18:27 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+11:18:27 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 1 min. Venit: 0.00 RON
+11:19:24 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:07 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:07 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:07 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:07 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> IN_USE
+11:37:07 - Eroare în procesor: 
+Traceback (most recent call last):
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 945, in transfer_data
+    message = await self.read_message()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1015, in read_message
+    frame = await self.read_data_frame(max_size=self.max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1090, in read_data_frame
+    frame = await self.read_frame(max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 1147, in read_frame
+    frame = await Frame.read(
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\framing.py", line 71, in read
+    data = await reader(2)
+           ^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 750, in readexactly
+    raise exceptions.IncompleteReadError(incomplete, n)
+asyncio.exceptions.IncompleteReadError: 0 bytes read on a total of 2 expected bytes
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 332, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 620, in send
+    await self.ensure_open()
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\websockets\legacy\protocol.py", line 921, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedError: no close frame received or sent
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\websockets.py", line 86, in send
+    await self._send(message)
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 345, in asgi_send
+    raise ClientDisconnected from exc
+uvicorn.protocols.utils.ClientDisconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\LifeOS\Archive\Pixel Forge\Project Karts\ProjectK\main.py", line 285, in processor_task
+    await self.broadcast_kart_updates(); await asyncio.sleep(CONFIG["LIVE_UI_UPDATE_SECONDS"])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LifeOS\Archive\Pixel Forge\Project Karts\ProjectK\main.py", line 297, in broadcast_kart_updates
+    await WEBSOCKET_MANAGER.broadcast({"type":"kart_update","data":sorted([k.to_dict() for k in self.karts.values()],key=lambda x:x['name'])})
+  File "C:\LifeOS\Archive\Pixel Forge\Project Karts\ProjectK\main.py", line 231, in broadcast
+    if c.client_state == WebSocketState.CONNECTED: await c.send_json(msg)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\websockets.py", line 176, in send_json
+    await self.send({"type": "websocket.send", "text": text})
+  File "C:\Users\CodeYS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\starlette\websockets.py", line 89, in send
+    raise WebSocketDisconnect(code=1006)
+starlette.websockets.WebSocketDisconnect
+11:37:07 - Revenue data saved to JSON file.
+11:37:08 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:37:08 - Clientul interfeței s-a deconectat.
+11:37:08 - Clientul interfeței s-a deconectat.
+11:37:08 - Clientul interfeței s-a deconectat.
+11:37:11 - Client nou conectat la interfață.
+11:37:11 - Client nou conectat la interfață.
+11:37:11 - Client nou conectat la interfață.
+11:37:12 - STARE: 'Kart-99B4' se schimbă de la IN_USE -> STATIONARY
+11:37:12 - CURSĂ TERMINATĂ: 'Kart-99B4'. Durată: 0 min. Venit: 0.00 RON
+11:37:12 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:12 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:12 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:12 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:12 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:12 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:12 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:12 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:12 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:16 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:16 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:16 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:16 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:18 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:18 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:22 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:22 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:37:22 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:37:22 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> STATIONARY
+11:38:21 - Clientul interfeței s-a deconectat.
+11:38:21 - Clientul interfeței s-a deconectat.
+11:38:21 - Clientul interfeței s-a deconectat.
+11:38:21 - Aplicația se oprește...
+11:38:21 - Scanner oprit pentru ciclul de repornire.
+11:38:22 - Am încărcat 4 karturi.
+11:38:22 - Aplicația pornește...
+11:38:22 - Scannerul pornește...
+11:38:22 - Revenue data saved to JSON file.
+11:38:23 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:38:24 - Client nou conectat la interfață.
+11:38:24 - Client nou conectat la interfață.
+11:38:24 - Client nou conectat la interfață.
+11:38:33 - Clientul interfeței s-a deconectat.
+11:38:33 - Clientul interfeței s-a deconectat.
+11:38:33 - Clientul interfeței s-a deconectat.
+11:38:33 - Aplicația se oprește...
+11:38:33 - Scanner oprit pentru ciclul de repornire.
+11:38:36 - Am încărcat 4 karturi.
+11:38:36 - Aplicația pornește...
+11:38:36 - Scannerul pornește...
+11:38:36 - Revenue data saved to JSON file.
+11:38:37 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:38:37 - Client nou conectat la interfață.
+11:38:37 - Client nou conectat la interfață.
+11:38:37 - Client nou conectat la interfață.
+11:39:58 - Clientul interfeței s-a deconectat.
+11:39:59 - Clientul interfeței s-a deconectat.
+11:40:00 - Clientul interfeței s-a deconectat.
+11:43:37 - Revenue data saved to JSON file.
+11:43:38 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:48:38 - Revenue data saved to JSON file.
+11:48:39 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:49:09 - Client nou conectat la interfață.
+11:53:39 - Revenue data saved to JSON file.
+11:53:40 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+11:53:58 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+11:54:18 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> IN_USE
+11:58:40 - Revenue data saved to JSON file.
+11:58:41 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:03:41 - Revenue data saved to JSON file.
+12:03:42 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:08:42 - Revenue data saved to JSON file.
+12:08:42 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:13:42 - Revenue data saved to JSON file.
+12:13:43 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:18:43 - Revenue data saved to JSON file.
+12:18:44 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:23:44 - Revenue data saved to JSON file.
+12:23:45 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:27:44 - STARE: 'Kart-99B4' se schimbă de la IN_USE -> STATIONARY
+12:27:44 - CURSĂ TERMINATĂ: 'Kart-99B4'. Durată: 33 min. Venit: 45.00 RON
+12:28:07 - Clientul interfeței s-a deconectat.
+12:28:07 - Aplicația se oprește...
+12:28:07 - Scanner oprit pentru ciclul de repornire.
+12:30:07 - Am încărcat 4 karturi.
+12:30:07 - Aplicația pornește...
+12:30:07 - Scannerul pornește...
+12:30:07 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:30:07 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:30:07 - STARE: 'Kart-309F' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:30:07 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+12:30:07 - Revenue data saved to JSON file.
+12:30:08 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:30:10 - Client nou conectat la interfață.
+12:30:28 - STARE: 'Kart-999F' se schimbă de la AWAITING_RIDE -> IN_USE
+12:30:28 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> IN_USE
+12:30:28 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+12:30:28 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> IN_USE
+12:30:38 - Am curățat 0 karturi inactive.
+12:31:16 - STARE: 'Kart-999F' se schimbă de la IN_USE -> STATIONARY
+12:31:16 - CURSĂ TERMINATĂ: 'Kart-999F'. Durată: 1 min. Venit: 0.00 RON
+12:31:20 - STARE: 'Kart-99B4' se schimbă de la IN_USE -> STATIONARY
+12:31:20 - CURSĂ TERMINATĂ: 'Kart-99B4'. Durată: 1 min. Venit: 0.00 RON
+12:32:08 - STARE: 'Kart-309F' se schimbă de la IN_USE -> STATIONARY
+12:32:08 - CURSĂ TERMINATĂ: 'Kart-309F'. Durată: 2 min. Venit: 0.00 RON
+12:33:18 - STARE: 'Kart-999A' se schimbă de la IN_USE -> STATIONARY
+12:33:18 - CURSĂ TERMINATĂ: 'Kart-999A'. Durată: 3 min. Venit: 0.00 RON
+12:35:08 - Revenue data saved to JSON file.
+12:35:09 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:36:54 - Clientul interfeței s-a deconectat.
+12:36:54 - Aplicația se oprește...
+12:36:54 - Scanner oprit pentru ciclul de repornire.
+12:36:55 - Am încărcat și resetat 4 karturi la starea STAȚIONAR.
+12:36:56 - Aplicația pornește...
+12:36:56 - Scannerul pornește...
+12:36:56 - Revenue data saved to JSON file.
+12:36:56 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:36:57 - Client nou conectat la interfață.
+12:37:05 - Clientul interfeței s-a deconectat.
+12:37:05 - Aplicația se oprește...
+12:37:05 - Scanner oprit pentru ciclul de repornire.
+12:37:06 - Am încărcat și resetat 4 karturi la starea STAȚIONAR.
+12:37:06 - Aplicația pornește...
+12:37:06 - Scannerul pornește...
+12:37:06 - Revenue data saved to JSON file.
+12:37:07 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:37:08 - Client nou conectat la interfață.
+12:37:08 - Client nou conectat la interfață.
+12:42:07 - Revenue data saved to JSON file.
+12:42:08 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:47:08 - Revenue data saved to JSON file.
+12:47:09 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:52:09 - Revenue data saved to JSON file.
+12:52:10 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+12:57:10 - Revenue data saved to JSON file.
+12:57:11 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+13:12:28 - Clientul interfeței s-a deconectat.
+13:12:28 - Clientul interfeței s-a deconectat.
+13:12:28 - Revenue data saved to JSON file.
+13:12:29 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+13:12:31 - Client nou conectat la interfață.
+13:12:31 - Client nou conectat la interfață.
+13:16:34 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+13:16:54 - STARE: 'Kart-999A' se schimbă de la AWAITING_RIDE -> IN_USE
+13:17:29 - Revenue data saved to JSON file.
+13:17:31 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+13:18:19 - STARE: 'Kart-999A' se schimbă de la IN_USE -> STATIONARY
+13:18:19 - CURSĂ TERMINATĂ: 'Kart-999A'. Durată: 1 min. Venit: 0.00 RON
+13:20:56 - Clientul interfeței s-a deconectat.
+13:20:57 - Client nou conectat la interfață.
+13:21:38 - Setările sistemului au fost actualizate.
+13:21:41 - Clientul interfeței s-a deconectat.
+13:21:41 - Client nou conectat la interfață.
+13:22:03 - Clientul interfeței s-a deconectat.
+13:22:31 - Revenue data saved to JSON file.
+13:22:32 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+13:27:32 - Revenue data saved to JSON file.
+13:27:33 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+13:30:25 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+13:30:45 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> IN_USE
+13:32:33 - Revenue data saved to JSON file.
+13:32:33 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+13:33:10 - STARE: 'Kart-99B4' se schimbă de la IN_USE -> STATIONARY
+13:33:10 - CURSĂ TERMINATĂ: 'Kart-99B4'. Durată: 2 min. Venit: 0.00 RON
+13:37:07 - Scanner oprit pentru ciclul de repornire.
+13:37:17 - Scannerul pornește...
+13:37:17 - Eroare scanner: Scanner already started. Repornire în 10s.
+13:37:17 - Scanner oprit pentru ciclul de repornire.
+13:37:27 - Scannerul pornește...
+13:37:27 - Eroare scanner: Scanner already started. Repornire în 10s.
+13:37:27 - Scanner oprit pentru ciclul de repornire.
+13:37:33 - Revenue data saved to JSON file.
+13:37:34 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+13:37:34 - Clientul interfeței s-a deconectat.
+13:37:34 - Aplicația se oprește...

@@ -1,0 +1,11 @@
+21:17:10 - Am încărcat 4 karturi.
+21:17:10 - Aplicația pornește...
+21:17:10 - Scannerul pornește...
+21:17:10 - STARE: 'Kart-999F' se schimbă de la STATIONARY -> AWAITING_RIDE
+21:17:10 - STARE: 'Kart-999A' se schimbă de la STATIONARY -> AWAITING_RIDE
+21:17:10 - STARE: 'Kart-309F' se schimbă de la AWAITING_RIDE -> IN_USE
+21:17:10 - STARE: 'Kart-99B4' se schimbă de la STATIONARY -> AWAITING_RIDE
+21:17:10 - Revenue data saved to JSON file.
+21:17:11 - Error pushing to GitHub: 401 Client Error: Unauthorized for url: https://api.github.com/repos/YDataCenter/RevenueKrt/contents/revenue.json
+21:17:12 - STARE: 'Kart-99B4' se schimbă de la AWAITING_RIDE -> STATIONARY
+21:17:14 - Aplicația se oprește...
